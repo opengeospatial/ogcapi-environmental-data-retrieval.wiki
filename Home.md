@@ -1,7 +1,9 @@
 ## Working Group Sign Up
 
-- Sign the [observer agreement](https://portal.opengeospatial.org/files/?artifact_id=91807) (requires an OGC portal account).
-- Visit the portal [project page](https://portal.opengeospatial.org/?m=projects&a=view&project_id=627) and make sure you have subscribed to the email list (requires an OGC portal account).
+While the Environmental Data Retrieval API Standards Working Group (EDR SWG) is being conducted as an open process, taking part in activities of the SWG other than contributing through github issues, requires membership in the SWG. 
+
+- Sign the [observer agreement](https://portal.opengeospatial.org/files/?artifact_id=91807).
+- Visit the portal [project page](https://portal.opengeospatial.org/?m=projects&a=view&project_id=627) and make sure you have subscribed to the email list.
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/Environmental-Data-Retrieval-API).
 
 ## Meetings
