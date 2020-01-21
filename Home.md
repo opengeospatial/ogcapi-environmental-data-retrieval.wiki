@@ -1,2 +1,3 @@
 - Meetings
   - [2020-01-15](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-15)
+  - [2020-01-22](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-22)
