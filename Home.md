@@ -7,5 +7,5 @@ While the Environmental Data Retrieval API Standards Working Group (EDR SWG) is 
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/Environmental-Data-Retrieval-API).
 
 ## Meetings
-- [2020-01-15](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-15)
 - [2020-01-22](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-22)
+- [2020-01-15](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-15)
