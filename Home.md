@@ -7,7 +7,7 @@ While the Environmental Data Retrieval API Standards Working Group (EDR SWG) is 
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/Environmental-Data-Retrieval-API).
 
 ## Meetings 
-Members of OGC ca also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the EDR API project folder.
+Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the EDR API project folder.
 
 - [2020-06-25 #15](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-06-25)
 - [2020-06-15 #16 at Virtual OGC TC](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-06-15)
