@@ -35,7 +35,7 @@ e.g.
       "velocity",
       "temperature"
     ],
-    "uri": "https://feature_identifier"
+    "uri": "https://.../collections/{cid}/locations/{lid}"
   },
   "id": "fid",
   "links": [
