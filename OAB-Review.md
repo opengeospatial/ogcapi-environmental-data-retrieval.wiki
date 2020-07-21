@@ -3,8 +3,26 @@
 
 ### Points to present
 
+1. Similar Web based APIs have been in production in several national hydro-meteorological services for several years, giving rise to the Weather on the Web (WotW) proposal. Mainly point, time-series, vertical profiles and areas.
 
+2. Much work was done on Met Ocean extensions and profiles of WCS, driven by international aviation and defence requirements, but the Web Coverage service has not proved scalable enough, for both big data and many users simultaneously.
 
+3. At a TC meeting a year ago, it was pointed out that the data patterns were not specific to Met Ocean, so EDR was chosen. It could actually be GDR - Geo-spatio-temporal Data Retrieval, but we though that too pretentious and a perhaps a step too far. 
+
+4. Geospatial use cases that could work: 
+4.1 Retrieve bone density from a 3D MRI scan, at a position or along a track.
+4.2 Retrieve colour from a location on a microscope slide.
+4.3 A case that would NOT work: retrieve the 997th Single Nucleotide Polymerase mutation from a sample of Y-DNA, or readout a specific AGCT codon.
+
+5. There are several implementations tracking the standard (Mark Burgoyne Met Office prototype, US NWS demsonstrator, ESRI facade on ArcImage Server, Met Office production code, IBL commercial implementation). Also interests to implement from several meteorological services and one oceanographic service.
+
+6. Technical content of queries been very stable for several weeks. Future technical content is known (ensembles, derived data, control over retrieval process, ...) 
+
+7. Main issue is tracking and consistency with other APIs, and producing a simple to use document for web developers and end users.
+
+8. Demos: URLs here please.
+
+9. The spec.
 
 
 ### OAB's response
