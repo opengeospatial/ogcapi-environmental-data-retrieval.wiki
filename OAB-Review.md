@@ -23,11 +23,11 @@
    Not an issue, but important: discovery and query metadata (e.g. API-Records)  
 
 8. Demos: URLs here please.
-   1. Mark  http://labs.metoffice.gov.uk/edr2/
-   2. Shane https://data-api.mdl.nws.noaa.gov/EDR-API 
-   3. Igor  tbd
-   4. Pete   ?
-- https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
+   1. Mark Burgoyne  http://labs.metoffice.gov.uk/edr2/
+   2. Shane Mill     https://data-api.mdl.nws.noaa.gov/EDR-API 
+   3. Igor Andruska  tbd
+   4. Pete Trevelyan   ?
+   5. Dave Blodgett  https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
 
 9. The spec.
 
