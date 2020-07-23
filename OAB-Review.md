@@ -19,6 +19,7 @@
 6. Technical content of queries been very stable for several weeks. Future technical content is known (ensembles, derived data, control over retrieval process, ...) 
 
 7. Main issue is tracking and consistency with other APIs, and producing a simple to use document for web developers and end users.
+   Another issue is common handling of incorrectly specified parameters, and how to return useful, humane, info to a `400` bad request)?
 
 8. Demos: URLs here please.
 - https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
