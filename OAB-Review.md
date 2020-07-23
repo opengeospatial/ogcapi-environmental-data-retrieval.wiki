@@ -21,6 +21,7 @@
 7. Main issue is tracking and consistency with other APIs, and producing a simple to use document for web developers and end users.
 
 8. Demos: URLs here please.
+- https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
 
 9. The spec.
 
