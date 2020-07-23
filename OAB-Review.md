@@ -22,6 +22,10 @@
    Another issue is common handling of incorrectly specified parameters, and how to return useful, humane, info to a `400` bad request)?
 
 8. Demos: URLs here please.
+   1. Mark
+   2. Shane
+   3. Pete
+   4. Igor
 - https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
 
 9. The spec.
