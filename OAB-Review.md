@@ -24,9 +24,9 @@
 
 8. Demos: URLs here please.
    1. Mark 
-   2. Shane
-   3. Pete
-   4. Igor
+   2. Shane https://data-api.mdl.nws.noaa.gov/EDR-API 
+   3. Igor
+   4. Pete
 - https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
 
 9. The spec.
