@@ -10,8 +10,11 @@
 3. At a TC meeting a year ago, it was pointed out that the data patterns were not specific to Met Ocean, so EDR was chosen as a name. It could actually be GDR - Geo-spatio-temporal Data Retrieval, but we thought that too pretentious and a perhaps a step too far. 
 
 4. Geospatial use cases that could work: 
+
 4.1 Retrieve bone density from a 3D MRI scan, at a position or along a track.
+
 4.2 Retrieve colour from a location on a microscope slide.
+
 4.3 A case that would NOT work: retrieve the 997th Single Nucleotide Polymerase mutation from a sample of Y-DNA, or readout a specific AGCT codon.
 
 5. There are several implementations tracking the standard (Mark Burgoyne Met Office prototype, US NWS demsonstrator, ESRI facade on ArcImage Server, Met Office production code, IBL both community and commercial implementations). Also interests to implement from several meteorological services and one oceanographic service.
