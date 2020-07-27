@@ -7,7 +7,7 @@
 
 2. Much work was done on Met Ocean extensions and profiles of WCS, driven by international aviation and defence requirements, but the Web Coverage service has not proved scalable enough, for both big data and many users simultaneously.
 
-3. At a TC meeting a year ago, it was pointed out that the data patterns were not specific to Met Ocean, so EDR was chosen. It could actually be GDR - Geo-spatio-temporal Data Retrieval, but we though that too pretentious and a perhaps a step too far. 
+3. At a TC meeting a year ago, it was pointed out that the data patterns were not specific to Met Ocean, so EDR was chosen as a name. It could actually be GDR - Geo-spatio-temporal Data Retrieval, but we thought that too pretentious and a perhaps a step too far. 
 
 4. Geospatial use cases that could work: 
 4.1 Retrieve bone density from a 3D MRI scan, at a position or along a track.
