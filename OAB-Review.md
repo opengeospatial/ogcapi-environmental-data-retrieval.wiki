@@ -32,7 +32,7 @@
    4. Pete Trevelyan   ?
    5. Dave Blodgett  https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
 
-9. The spec.
+9. The spec. at http://docs.opengeospatial.org/DRAFTS/19-086.html
 
 
 ### OAB's response
