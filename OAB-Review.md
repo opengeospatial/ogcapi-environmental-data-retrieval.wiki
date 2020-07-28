@@ -29,10 +29,14 @@
    1. Mark Burgoyne  http://labs.metoffice.gov.uk/edr2/
    2. Shane Mill     https://data-api.mdl.nws.noaa.gov/EDR-API 
    3. Igor Andruska  http://ogcie.iblsoft.com:8089/oab/ 
-   4. Pete Trevelyan   ?
+   4. Pete Trevelyan   ESRI Image Server facade?
    5. Dave Blodgett  https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Monitoring-network-mockup
 
 9. The spec. at http://docs.opengeospatial.org/DRAFTS/19-086.html
 
 
 ### OAB's response
+
+NOTUC to release for Public Review.
+
+It was suggested that the public be asked for suggestions for simplifying and making the document easier to understand.
