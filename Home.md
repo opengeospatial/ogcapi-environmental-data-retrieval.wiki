@@ -9,11 +9,12 @@ While the Environmental Data Retrieval API Standards Working Group (EDR SWG) is 
 ## Progress
 The WG had a virtual Hackathon/Sprint in March 2020. It was organised using another [GitHub repo](https://github.com/opengeospatial/EDR-API-Sprint). The [final report](https://github.com/opengeospatial/EDR-API-Sprint/blob/master/EDR-API-Sprint-ER/20-032.pdf) is also on the [OGC Portal](https://portal.ogc.org/files/?artifact_id=93357&version=1).
 
-[OGC Architecture Board Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review) is due on Tuesday 28 July 2020.
+[OGC Architecture Board Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review) was held on Tuesday 28 July 2020.
 
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the EDR API project folder.
 
+- [2020-07-30 #22](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-30)
 - [2020-07-23 #21](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-23)
 - [2020-07-16 #20](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-16)
 - [2020-07-09 #19](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-09)
