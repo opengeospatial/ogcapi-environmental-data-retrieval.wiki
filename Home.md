@@ -7,32 +7,39 @@ While the Environmental Data Retrieval API Standards Working Group (EDR SWG) is 
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/Environmental-Data-Retrieval-API).
 
 ## Progress
-The WG had a virtual Hackathon/Sprint in March 2020. It was organised using another [GitHub repo](https://github.com/opengeospatial/EDR-API-Sprint). The [final report](https://github.com/opengeospatial/EDR-API-Sprint/blob/master/EDR-API-Sprint-ER/20-032.pdf) is also on the [OGC Portal](https://portal.ogc.org/files/?artifact_id=93357&version=1).
+The WG had a virtual Hackathon/Sprint in March 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/EDR-API-Sprint). The [final report](https://github.com/opengeospatial/EDR-API-Sprint/blob/master/EDR-API-Sprint-ER/20-032.pdf) is also on the [OGC Portal](https://portal.ogc.org/files/?artifact_id=93357&version=1).
 
 [OGC Architecture Board Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review) was held on Tuesday 28 July 2020.
 
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the EDR API project folder.
 
-- [2020-07-30 #22](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-30)
-- [2020-07-23 #21](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-23)
-- [2020-07-16 #20](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-16)
-- [2020-07-09 #19](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-09)
-- [2020-07-02 #18](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-02)
-- [2020-06-25 #17](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-06-25)
-- [2020-06-15 #16 at Virtual OGC TC](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-06-15)
-- [2020-06-11 #15](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-06-11)
-- [2020-06-04 #14](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-06-04)
-- [2020-05-28 #13](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-05-28)
-- [2020-05-21 #12](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-05-21)
-- [2020-05-14 #11](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-05-14)
-- [2020-04-30 #10](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-04-30)
-- [2020-04-23 #09](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-04-23)
-- [2020-04-09 #08](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-04-09)
+- [2020-07-30 #22](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-07-30)
+
+<details><summary>Older meetings</summary>
+<p>
+
+- [2020-07-23 #21](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-07-23)
+- [2020-07-16 #20](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-07-16)
+- [2020-07-09 #19](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-07-09)
+- [2020-07-02 #18](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-07-02)
+- [2020-06-25 #17](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-06-25)
+- [2020-06-15 #16 at Virtual OGC TC](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-06-15)
+- [2020-06-11 #15](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-06-11)
+- [2020-06-04 #14](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-06-04)
+- [2020-05-28 #13](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-05-28)
+- [2020-05-21 #12](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-05-21)
+- [2020-05-14 #11](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-05-14)
+- [2020-04-30 #10](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-04-30)
+- [2020-04-23 #09](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-04-23)
+- [2020-04-09 #08](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-04-09)
 - [2020-03-05 #07] face to face meeting at TC Ottawa
-- [2020-02-26 #06](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-02-26)
-- [2020-02-19 #05](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-02-19)
-- [2020-02-12 #04](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-02-12)
-- [2020-01-29 #03](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-29)
-- [2020-01-22 #02](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-22)
-- [2020-01-15 #01](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-01-15)
+- [2020-02-26 #06](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-02-26)
+- [2020-02-19 #05](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-02-19)
+- [2020-02-12 #04](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-02-12)
+- [2020-01-29 #03](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-01-29)
+- [2020-01-22 #02](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-01-22)
+- [2020-01-15 #01](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-01-15)
+
+</p>
+</details>
