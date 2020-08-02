@@ -14,7 +14,7 @@ The WG had a virtual Hackathon/Sprint in March 2020. It was organized using anot
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the EDR API project folder.
 
-- [2020-07-30 #22](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/meetings/2020-07-30)
+- [2020-07-30 #22](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-07-30)
 
 <details><summary>Older meetings</summary>
 <p>
