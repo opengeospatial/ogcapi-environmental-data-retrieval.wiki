@@ -194,7 +194,8 @@ Lists all collections including collection info.
 
 OGC API Features interface that provides geoJSON, temporal, and parameter metadata for each item. This is ostensibly the catalog of data available from this EDR API as sampling features that already exist / are discoverable. For EDR, this would adhere to the EDRFeatureCollectionGeoJSON JSON Schema ([properties declared here](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/blob/master/candidate-standard/openapi/EDR_OpenAPI.yaml#L2441) include: datetime, parametername, label, and uri.)
 
-e.g.
+<details><summary>Unroll for JSON Example</summary>
+<p>
 
 ```json
 {
@@ -210,40 +211,37 @@ e.g.
     "datetime": "2018-02-12T00:00:00Z/2018-03-18T12:31:12Z",
     "label": "Monitoring site name",
     "parametername": [
-      "velocity",
-      "temperature"
+      "daily_streamflow",
+      "gage_height"
     ],
-    "edrqueryendpoint": "https://.../collections/{cid}/locations/{lid}"
+    "edrqueryendpoint": "https://labs.waterservices.usgs.gov/collections/stream_gage/locations/0123456789"
   },
-  "id": "fid",
+  "id": "0123456789",
   "links": [
     {
       "rel": "self",
       "type": "application/geo+json",
       "title": "This document as GeoJSON",
-      "href": "https://.../collections/{cid}/items/{fid}?f=json"
+      "href": "https://labs.waterservices.usgs.gov/collections/stream_gage/items/0123456789?f=json"
     },
     {
       "rel": "alternate",
       "type": "text/html",
       "title": "This document as HTML",
-      "href": "https://.../collections/{cid}/locations/{fid}?f=html"
+      "href": "https://labs.waterservices.usgs.gov/collections/stream_gage/items/0123456789?f=html"
     },
-    {
-      "rel": "alternate",
-      "type": "application/prs.coverage+json",
-      "title": "This location as coverage JSON",
-      "href": "https://.../collections/{cid}/locations/{fid}"
-    }
     {
       "rel": "collection",
       "type": "application/json",
       "title": "Reference Gages",
-      "href": "https://.../collections/{cid}"
+      "href": "https://labs.waterservices.usgs.gov/collections/stream_gage/"
     }
   ]
 }
 ```
+
+</p>
+</details>
 
 ## `/collections/{collectionID}/locations`
 
