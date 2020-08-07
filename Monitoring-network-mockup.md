@@ -81,7 +81,7 @@ Lists all collections including collection info.
         }
       ],
       "parameters": {
-        "Daily Streamflow": {
+        "daily_streamflow": {
           "type": "Parameter",
           "description": {
             "en": "Daily Streamflow"
@@ -106,7 +106,7 @@ Lists all collections including collection info.
             "period": "P1D"
           }
         },
-        "River Stage": {
+        "gage_height": {
           "type": "Parameter",
           "description": {
             "en": "Instantaneous River Stage"
