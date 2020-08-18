@@ -45,4 +45,5 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 </p>
 </details>
 
+## Future Work
 [Future Work](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Future-Work) placeholder
