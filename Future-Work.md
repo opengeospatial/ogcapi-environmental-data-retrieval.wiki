@@ -25,11 +25,15 @@ Common Data Transformations
 * Resample/reproject: provide part of a dataset on a new domain based on user’s selected geometry, time instant / time range, and/or parameter / parameter set – resample will use interpolation to recalculate data values at positions specified in the user’s request e.g. for re-gridding to a standard grid with different resolution or projection [resampling / reprojection needs significant domain insight to use without introducing unwanted errors or side-effects … goal is to retain the essential scientific characteristics and integrity of the data; PP might aim to improve the scientific characteristics]
 
 Definitions:
+
 Domain – the set of positions in space and/or time for which data values are available
+
 Range – the set of data values
 
 Examples:
+
 Dataset arithmetic – evaluating temperature anomaly by subtracting the long-term mean annual average temperature field from the annual average temperature field for a given year
+
 Dataset arithmetic – evaluating wind velocity as √((x wind)2 + (y wind)2)
 
 Generalised ‘reshaping’ of datasets not routinely done
