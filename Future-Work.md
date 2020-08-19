@@ -45,7 +45,7 @@ Missing data handling can be complicated and challenging
 
 Extract – includes operations like slice and trim
 
-Visualise – avoid overloading with style information; app developers can add this afterward?
+Visualise – avoid overloading with style information; app developers can add this afterward? Key factors: discrete/categorical values versus continuous/field/coverage; scalar vector or tensor fields; dimensionality 1/2/3/etc. Secondary factors: distribution/variability/scale; others?
 
 Mask – is this really a common operation?
 
