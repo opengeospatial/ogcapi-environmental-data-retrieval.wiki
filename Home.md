@@ -11,6 +11,8 @@ The WG had a virtual Hackathon/Sprint in March 2020. It was organized using anot
 
 [OGC Architecture Board Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review) was held on Tuesday 28 July 2020.
 
+The draft standard was released by OGC for public comment on 27 August 2020.
+
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the EDR API project folder.
 
