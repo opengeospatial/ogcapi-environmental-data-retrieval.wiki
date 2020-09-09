@@ -14,7 +14,13 @@ Common Data Transformations
 * Dataset arithmetic: combining datasets with consistent domains using arithmetic functions – enhanced by using unit of measure to assess whether it is sensible to combine those datasets
 * Generate summary statistics: evaluating a standard set of summary statistics for a dataset e.g. max, min, mean, std deviation
 * [simple] Collapse: reducing the dimensionality of a dataset by evaluating a standard set of summary statistics for the values along one axis e.g. converting a {x, y, t} dataset of temperatures to a {x, y} dataset with values of temperature max, min, mean and standard deviation for the time-range of the original dataset
-* Handle missing data: (i) converting ‘magic numbers’ to missing data values, (ii) converting data-gaps to missing data values i.e. creating a regular structured dataset for simple processing, (iii) generating statistics on the amount of missing data values in a dataset
+* Handle missing data:
+
+      i) converting ‘magic numbers’ to missing data values,
+
+      ii) converting data-gaps to missing data values i.e. creating a regular structured dataset for simple processing,
+
+      iii) generating statistics on the amount of missing data values in a dataset
 * Group: aggregating multiple data fields into a single file
 * Concatenate: combine multiple consistent datasets with a continuous time axis into a single dataset
 * Restructure*: modify how data is persisted to disk to optimise access patterns i.e. convert a dataset persisted as a set of files with each file containing values for all parameters at a given time-step to each file containing all time-steps for a given parameter 
