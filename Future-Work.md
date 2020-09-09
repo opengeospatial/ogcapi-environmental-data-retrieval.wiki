@@ -7,7 +7,7 @@ It was also agreed that a more sophisticated EDR API might entail processing set
 
 Obviously, some of this can be done in common processing environments such as python, Javascript, R, WPS, etc, so there is a debate to be had over what should be 'built-in' to the API and which should be firmly in a general purpose programming environment.
 
-To this end, here is a list of various common datsa manipulation patters that might be helpful
+To this end, here is a list of various common data manipulation patters that might be helpful
 
 Common Data Transformations
 * Enrich metadata: adding metadata fields to support downstream data usage
