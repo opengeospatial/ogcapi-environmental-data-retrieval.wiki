@@ -1,6 +1,20 @@
 ## Future Work
+### Tentative priorities
+1. Interoperability Plugfest
 
-### 1. Ensembles
+2. Interoperability and consistency with OGC API Records for metadata for datasets/distributions/service endpoints
+
+3. Progress CoverageJSON in WCS SWG
+
+4. 1st order stats and thresholding from collections/ensembles
+
+5. Asynchronous approaches
+
+6. Security
+
+7. Interoperability and consistency with WPS
+
+### Ensembles
 At various meetings, and the orginal Charter, it was agreed that the support for Ensemble type data would be tackled as second phase of the EDR API.
 
 It was also agreed that a more sophisticated EDR API might entail processing sets of data, such as an ensemble, rather than just retrieving stored values.  E.g. Retrieve the min/max/mean/mode value from a datastore, or get the quartile/decile/percentile values, only those values above/below/between threshold values, etc.
@@ -63,7 +77,7 @@ Geometry used for extract / resample can be 0d (point), 1d (line – e.g. vertic
 
 Resampling is very easy to get wrong – it’s more akin to a post-processing activity and needs scientific or domain insight to do correctly
 
-### 2. Coverage JSON
+### Coverage JSON
 
 Coverage JSON was devised at Reading University, UK, several years ago. To make it a formal OGC standard is now a work item in the newly re-chartered Web Coverage Service Standard Working Group. 
 
