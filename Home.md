@@ -13,6 +13,8 @@ The WG had a virtual Hackathon/Sprint in March 2020. It was organized using anot
 
 The [draft standard](http://mail.opengeospatial.org/lists/lt.php?tid=fR4GDQdRBVReAR1RUwtWSFADDlYZCQYFUBkAUlFbCwJWBwRWBwFKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) was [released by OGC](https://www.ogc.org/pressroom/pressreleases/3280?utm_source=phplist759&utm_medium=email&utm_content=HTML&utm_campaign=OGC+seeks+public+comment+on+new+OGC+API+for+Environmental+Data+Retrieval) for [public comment](http://mail.opengeospatial.org/lists/lt.php?tid=fR4AUFQAB1VQUh0GAwxYSFBUUQQZUQlRVhlbXwBRC1QMUAYNVVZKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) on 27 August 2020. The comment period closes on 28 September 2020.
 
+A number of example implementations are available. An index of them can be found [here.](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Example-Environmental-Data-Retrieval-API-Implementations)
+
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
 
