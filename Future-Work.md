@@ -21,9 +21,11 @@ It was also agreed that a more sophisticated EDR API might entail processing set
 
 Obviously, some of this can be done in common processing environments such as python, Javascript, R, WPS, etc, so there is a debate to be had over what should be 'built-in' to the API and which should be firmly in a general purpose programming environment.
 
-To this end, here is a list of various common data manipulation patters that might be helpful
+To this end, below is a list of various common data manipulation patters that might be helpful.
 
-Common Data Transformations
+World Meteorological Organisation [Guidelines for ensemble forecasts](https://www.wmo.int/pages/prog/www/DPFS/Manual/documents/1091_Guidelines_on_EPS_en.pdf) are in [Chapter 4](https://www.wmo.int/pages/prog/www/DPFS/Manual/documents/1091_Guidelines_on_EPS_en.pdf#%5B%7B%22num%22%3A33%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22Fit%22%7D%5D). 
+
+### Common Data Transformations
 * Enrich metadata: adding metadata fields to support downstream data usage
 * Dataset arithmetic: combining datasets with consistent domains using arithmetic functions – enhanced by using unit of measure to assess whether it is sensible to combine those datasets
 * Generate summary statistics: evaluating a standard set of summary statistics for a dataset e.g. max, min, mean, std deviation
