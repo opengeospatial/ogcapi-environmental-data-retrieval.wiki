@@ -87,3 +87,8 @@ The original specification adopted a single dimension array implementation to re
 
 Now that JSON-LD 1.1 has been released, it is possible that a more strict multi-dimensional approach could be adopted, though the JSON nesing of objects that is required may introduce unacceptable processing overheads. The adavntage would be possible full alignment with OGC CIS JSON.
 
+### Ideas from Met Ocean DWG session
+Clarify interactions with rest of APIs
+Best practices for metadata, and STAC intereacting with API - Records
+Inspire tryng to figure out how to assess APIs. Currently looking at API - Features as only published standard
+Use TestBed 16 DAPA Engineering Report for ideas and approaches
