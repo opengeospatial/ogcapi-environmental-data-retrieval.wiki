@@ -18,7 +18,7 @@ A number of example implementations are available. An index of them can be found
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
 
-- [2020-10-01 #28](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-10-01)
+- [2020-10-01 #28](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-09-24)
 
 <details><summary>Older meetings</summary>
 <p>
