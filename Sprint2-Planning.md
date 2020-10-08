@@ -36,3 +36,24 @@ one each for sampling geometries (Position, Area, trajectory)
 ### List of servers
 
 ### List of clients
+
+notes from Joint session with API-Records
+
+
+    Metadata consistent with other APIs Common to make APIs work, etc
+
+    Search Engine metadata for discovery on the Web API-Discovery consistent with Dublin Core, GeoJSON, API-Features-Core Easily extended. E.g. Met Ocean extensions
+
+    Discussed possibilities of API-records 'q=' and 'type=' options for Met Ocean
+
+Links from GTM Chat
+
+Panagiotis (Peter) A. Vretanos https://github.com/opengeospatial/ogcapi-records/issues/42
+
+Clemens Portele (interactive instruments) I don't think feature geometry type is part of Records
+
+Tom Kralidis example: https://github.com/opengeospatial/ogcapi-records/blob/master/core/examples/json/example_record.json
+
+Tom Kralidis defining MetOcean types: https://github.com/OGCMetOceanDWG/ogcapi-records-metocean-bp/issues/1
+
+Tom Kralidis "metoc:keywords": { "thesaurus": "http://foo", "keyword-list": ["foo, "bar", "baz"] }
