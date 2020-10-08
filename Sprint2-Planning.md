@@ -13,19 +13,27 @@ Common, Collections and other API support
 
 Optional metadata (Provenance? Usage?)
 
+Search Engine metadata for discovery on the Web 
+
+API-Records consistent with Dublin Core, GeoJSON, API-Features-Core 
+
+    Easily extended. E.g. Met Ocean extensions
+
+    Discussed possibilities of API-records 'q=' and 'type=' options for Met Ocean. 'geometry=' not part of Records 
+
 3. Test development
 
-OpenAPI Schema
+   OpenAPI Schema
 
-CITE Tests
+   CITE Tests
 
 4. Cross-API consistency
 
-API-Common Parts Core, Collections, (CRS?) (Transactions- NO)
+   API-Common Parts Core, Collections, (CRS?) (Transactions- NO)
 
-API-Records
+   API-Records
 
-geospatial workflows
+   Geospatial workflows
 
 ### Tasks
 Agree Use cases to inform Sprint work
@@ -33,24 +41,17 @@ one each for sampling geometries (Position, Area, trajectory)
 
 'Show and Tell' demo at pre-sprint Webinar, 4 Nov 2020
 
+   First with User Iterface, perhaps via Mark Burgoyne's Jupyter Notebook
+
+   then with emphasis on URL and technical detail, using IBL implementation 
+
 ### List of servers
 
 ### List of clients
 
-notes from Joint session with API-Records
-
-
-    Metadata consistent with other APIs Common to make APIs work, etc
-
-    Search Engine metadata for discovery on the Web API-Discovery consistent with Dublin Core, GeoJSON, API-Features-Core Easily extended. E.g. Met Ocean extensions
-
-    Discussed possibilities of API-records 'q=' and 'type=' options for Met Ocean
-
-Links from GTM Chat
+### See also
 
 Panagiotis (Peter) A. Vretanos https://github.com/opengeospatial/ogcapi-records/issues/42
-
-Clemens Portele (interactive instruments) I don't think feature geometry type is part of Records
 
 Tom Kralidis example: https://github.com/opengeospatial/ogcapi-records/blob/master/core/examples/json/example_record.json
 
