@@ -20,7 +20,7 @@ A second virtual Hackathon/Sprint will be held 9-10 November 2020. It will be or
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
 
-- [2020-10-08 #29](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-10-08)
+- [2020-10-08 #29 and Joint session with API-Records SWG](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-10-08)
 
 <details><summary>Older meetings</summary>
 <p>
