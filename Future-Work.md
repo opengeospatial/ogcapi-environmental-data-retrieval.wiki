@@ -6,13 +6,15 @@
 
 3. Progress CoverageJSON in WCS SWG
 
-4. 1st order stats and thresholding from collections/ensembles
+4. Incremental improvements, such as POST for coordinates, stored queries, etc
 
-5. Asynchronous approaches
+5. 1st order stats and thresholding from collections/ensembles
 
-6. Security
+6. Asynchronous approaches
 
-7. Interoperability and consistency with WPS
+7. Security
+
+8. Interoperability and consistency with WPS
 
 ### Ensembles
 At various meetings, and the orginal Charter, it was agreed that the support for Ensemble type data would be tackled as second phase of the EDR API.
