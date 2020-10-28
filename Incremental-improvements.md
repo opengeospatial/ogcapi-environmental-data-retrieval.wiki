@@ -2,7 +2,7 @@
 
 ### OAB asked SWG to review and improve OGC Web API Guidelines
 
-* IETF is setting up [HTTP API WG](https://www.ietf.org/proceedings/108/slides/slides-108-dispatch-http-api-building-blocks-00)
+* IETF is setting up [HTTP API Building Blocks WG](https://www.ietf.org/proceedings/108/slides/slides-108-dispatch-http-api-building-blocks-00)
 
 ### Ideas from Met Ocean DWG session
 
