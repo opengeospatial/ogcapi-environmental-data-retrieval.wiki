@@ -1,4 +1,4 @@
-##Progress CoverageJSON in WCS SWG
+## Progress CoverageJSON in WCS SWG
 
 ### Coverage JSON
 
