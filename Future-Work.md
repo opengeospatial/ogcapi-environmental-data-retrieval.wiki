@@ -5,8 +5,8 @@
 2. [Interoperability and consistency with OGC API Records for metadata for datasets/distributions/service endpoints](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Future-Work:-API-Records-and-Metadata-consistency)
 
 3. [Progress CoverageJSON standardisation in WCS SWG](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Future-Work:-Progress-CoverageJSON-in-WCS-SWG)
-4. Incremental improvements, such as POST for coordinates, stored queries, etc
 
+4. [Incremental improvements](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Incremental-improvements)
 5. [1st order stats and thresholding from collections/ensembles](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Future-work:-1st-order-stats-and-thresholding-from-collections-ensembles)
 
 6. Asynchronous approaches
