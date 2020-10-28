@@ -1,6 +1,6 @@
 ## Interoperability and consistency with OGC API Records for metadata for datasets/distributions/service endpoints
 ### Data/Metadata search and discovery and usage
-A lot of work ha been done by the Research Data Alliance and its various Task Forces. The [Data Discovery Paradigms Interest Group](https://www.rd-alliance.org/groups/data-discovery-paradigms-ig) ranked issues at set up several Task Forces, most of which have reported into other groups.
+A lot of work has been done by the Research Data Alliance and its various Task Forces. The [Data Discovery Paradigms Interest Group](https://www.rd-alliance.org/groups/data-discovery-paradigms-ig) ranked issues at set up several Task Forces, most of which have reported into other groups.
 
 * [Best Practice for Data Repository on Data Discovery ](https://docs.google.com/document/d/1qCI0ZPVknibPGJGP3Ol1xn_lvtqfwlM6tFFL1aw0DBA/edit)
 
