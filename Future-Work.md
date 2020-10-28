@@ -1,6 +1,6 @@
 ## Future Work
 ### Tentative priorities
-1. Interoperability Plugfest
+1. Interoperability Plugfest. See separate [Sprint Repository](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2)
 
 2. Interoperability and consistency with OGC API Records for metadata for datasets/distributions/service endpoints
 
