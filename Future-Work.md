@@ -19,7 +19,7 @@
 ### Policies to be followed where possible
 The API should use [OGC-API-Common-Part1:Core](https://github.com/opengeospatial/oapi_common/tree/master/core)
 
-The API should use [Candidate OGC-API-Common-Part1:Collections](https://github.com/opengeospatial/oapi_common/tree/master/collections)
+The API should use [Candidate OGC-API-Common-Part2:Collections](https://github.com/opengeospatial/oapi_common/tree/master/collections)
 
 The API should be compatible with [OGC API-Features-Part 1:Core](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html)
 
