@@ -15,7 +15,7 @@ The [draft standard](http://mail.opengeospatial.org/lists/lt.php?tid=fR4GDQdRBVR
 
 A number of example implementations are available. An index of them can be found [here.](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Example-Environmental-Data-Retrieval-API-Implementations)
 
-A second virtual Hackathon/Sprint will be held 9-10 November 2020. It will be organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There will be a public Webinar beforehand on Wednesday 4 November 2020. Current planning is being done [here](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Sprint2-Planning).
+A second virtual Hackathon/Sprint will be held 9-10 November 2020. It will be organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There was a public Webinar beforehand on Wednesday 4 November 2020. Current planning is being done in a [separate repository](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2).
 
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
