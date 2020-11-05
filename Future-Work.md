@@ -12,7 +12,7 @@
 
 6. Asynchronous approaches
 
-7. Security
+7. [Security](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Security)
 
 8. Interoperability and consistency with WPS
 
