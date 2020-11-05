@@ -29,3 +29,11 @@ The API should adhere to [OGC Policy on Naming of OGC API Standards, Repositorie
 
 The API should follow [OGC JSON Best Practice](https://github.com/opengeospatial/architecture-dwg/tree/master/json-best-practice)
 
+The API should follow [W3C Data on the Web Best Practices](https://www.w3.org/TR/dwbp/)
+
+The API should follow [W3C Spatial Data on the Web Best Practices](https://www.w3.org/TR/sdw-bp/)
+
+
+
+
+
