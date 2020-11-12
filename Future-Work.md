@@ -45,7 +45,7 @@ The API should follow [W3C Spatial Data on the Web Best Practices](https://www.w
 
 * [WKT Well Known Text](http://portal.opengeospatial.org/files/?artifact_id=25355) (see Sections 6 and 7) 
 
-* [WKT Well Known Text for CRS Coordinate Reference Systems](http://docs.opengeospatial.org/is/18-010r7/18-010r7.html)
+* [WKT Well Known Text for Coordinate Reference Systems (CRS)](http://docs.opengeospatial.org/is/18-010r7/18-010r7.html)
 
 * [DateTime strings, IETF RFC3339](https://tools.ietf.org/html/rfc3339) (profile of ISO8601)
 
