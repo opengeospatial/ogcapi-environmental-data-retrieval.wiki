@@ -33,6 +33,32 @@ The API should follow [W3C Data on the Web Best Practices](https://www.w3.org/TR
 
 The API should follow [W3C Spatial Data on the Web Best Practices](https://www.w3.org/TR/sdw-bp/)
 
+### Current Normative references and other related specs
+
+* OGC API - Common - Part 1: Core
+** repository http://docs.opengeospatial.org/DRAFTS/19-072.html
+
+* OGC API - Common - Part 2: Collections
+** repository http://docs.opengeospatial.org/DRAFTS/20-024.html
+
+* OGC API - Features - Part 1: Core
+** repository http://docs.opengeospatial.org/is/17-069r3/17-069r3.html
+
+* OpenAPI
+** spec https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.1.md
+
+* WKT Well Known Text
+** spec http://portal.opengeospatial.org/files/?artifact_id=25355 (see Sections 6 and 7) 
+
+* WKT Well Known Text for CRS Coordinate Reference Systems
+** spec http://docs.opengeospatial.org/is/18-010r7/18-010r7.html
+
+* DateTime strings IETF RFC 3339 (profile of ISO8601)
+** spec https://tools.ietf.org/html/rfc3339 
+
+* CoverageJSON
+** spec https://covjson.org/spec/
+** overview https://www.w3.org/TR/covjson-overview/
 
 
 
