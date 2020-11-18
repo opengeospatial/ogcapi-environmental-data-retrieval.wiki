@@ -1,5 +1,9 @@
-## Comparing WCS2.1 and the EDR 1.0
-Comparing the two protocols is fairly straightforward at the top level. They each have two parts, i.e. discovery and data extraction by sub-setting. The WCS2.1 protocol is based on the definition of a coverage i.e. its description and abstraction, whereas the EDR is based on the concept of collections, that in their simplest form are groupings of entities. Each entity is denoted by a collectionId and contains a set of parameters belonging to that collection. The collection metadata is in two parts, the first is specific to that collection and includes information such as the collectionId and the spatial/temporal extent shared by all parameters within that collection. The parameter specific metadata contains the type and measurement details using links to the relevant resource.
+## Comparing WCS2.1 and EDR 1.0
+Comparing the two protocols is fairly straightforward at the top level. They each have two parts, i.e. discovery, and data extraction by sub-setting. 
+
+WCS2.1 is based on the definition of a coverage i.e. its description and abstraction, whereas the EDR is based on the concept of collections, that in their simplest form are groupings of entities. Each entity is denoted by a collectionId and contains a set of parameters/variables/measurements/observations belonging to that collection. The collection metadata is in two parts:
+1. Specific to that collection and includes information such as the collectionId and the spatial/temporal extent shared by all parameters within that collection. 
+2. The parameter specific metadata contains the type and measurement details using links to the relevant resource.
 
 In this comparison it is helpful to think of an instance of a collection (i.e. it has a collectionId) as the equivalent of a coverage, but is important to understand that a collection instance is no way constrained to be a “coverage instance”.   In these examples all parameters in the collection instance are the equivalent of coverage properties (range type) whilst the domain is described at the collection level by the “extent” object. 
 
@@ -10,11 +14,11 @@ DescribeCoverage== http://localhost:5050/collections/{collectionId}
 GetCoverage==      http://localhost:5050/collections{collectionId}/position
                    http://localhost:5050/collections/{collectionId}/area
                    http://localhost:5050/collections{collectionId}/cube
-Note that the EDR API supports other sampling geometries such as trajectory and corridor.
+Note that the EDR API supports other sampling geometries such as radius (around a point), trajectory and corridor.
 
 The comparisons:-
-1.    The GetCapabilities request returns a lot of service related metadata, and a description of each coverage including its geospatial/temporal extent, but no information on the parameters; that is a difference between the EDR.
-2.    The DescribeCoverage requests returns a very similar document to the equivalent EDR.
+1.    The GetCapabilities request returns a lot of service related metadata, and a description of each coverage including its geospatial/temporal extent, but no information on the parameters which is different from the EDR.
+2.    The DescribeCoverage request returns a very similar document to the equivalent EDR.
 3.    The GetCoverage request is different to the EDR equivalent as the extraction patterns are in natural language e.g. points, area etc. whereas the WCS uses TRIM and SLICE and the appropriate axes names. This makes it much more verbose.
 Below are some examples:-
  
