@@ -51,6 +51,14 @@ The API should follow [W3C Spatial Data on the Web Best Practices](https://www.w
 
 * [CoverageJSON](https://covjson.org/spec/) and [overview](https://www.w3.org/TR/covjson-overview/)
 
+### Examples compared to other standards  
 
+WCS and EDR
+
+SOS/SWE/O&M and EDR
+
+TestBed16 DAPA and EDR
+
+Anything else?
 
 
