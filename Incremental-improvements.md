@@ -24,4 +24,4 @@ Use Case 1: Forecast hurricane/typhoon track and impact area.
 
 Use Case 2: Search area for person fallen overboard from a ship.
 
-Use Case 3: Release of a pollutant, wether chemical or radioactive. This case is for a relatively instantaneous release, because continuing, long lasting, releases give very complex patterns that cannot be modelled by a variable width/depth corridor. Could be atmospheric or underwater.
+Use Case 3: Release of a pollutant, whether chemical or radioactive. This case is for a relatively instantaneous release, because continuing, long lasting, releases give very complex patterns that cannot be modelled by a variable width/depth corridor. Could be atmospheric or underwater.
