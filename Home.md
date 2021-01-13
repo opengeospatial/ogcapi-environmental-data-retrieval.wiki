@@ -17,7 +17,7 @@ A number of example implementations are available. An index of them can be found
 
 A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There was a public Webinar beforehand on Wednesday 4 November 2020. 
 
-The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Memebers to release the current specification as a full standard.
+The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard.
 
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
