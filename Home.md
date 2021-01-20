@@ -13,7 +13,7 @@ The WG had a virtual Hackathon/Sprint in March 2020. It was organized using anot
 
 The [draft standard](http://mail.opengeospatial.org/lists/lt.php?tid=fR4GDQdRBVReAR1RUwtWSFADDlYZCQYFUBkAUlFbCwJWBwRWBwFKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) was [released by OGC](https://www.ogc.org/pressroom/pressreleases/3280?utm_source=phplist759&utm_medium=email&utm_content=HTML&utm_campaign=OGC+seeks+public+comment+on+new+OGC+API+for+Environmental+Data+Retrieval) for [public comment](http://mail.opengeospatial.org/lists/lt.php?tid=fR4AUFQAB1VQUh0GAwxYSFBUUQQZUQlRVhlbXwBRC1QMUAYNVVZKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) on 27 August 2020. The comment period closed on 28 September 2020.
 
-A number of example implementations are available. An index of them can be found [here](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/Implementations.md) and on [this wiki.](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Example-Environmental-Data-Retrieval-API-Implementations)
+A number of example implementations are available and details of them can be found [here](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/Implementations.md).
 
 A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There was a public Webinar beforehand on Wednesday 4 November 2020. 
 
