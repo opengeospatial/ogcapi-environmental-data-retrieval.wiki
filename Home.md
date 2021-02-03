@@ -17,17 +17,18 @@ A number of example implementations are available and details of them can be fou
 
 A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There was a public Webinar beforehand on Wednesday 4 November 2020. 
 
-The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard.
+The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard. The vote will conclude on the 8 March 2021.
 
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
 
+- [2021-02-04 #41](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-04)
 - [2021-01-28 #40](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-28)
-- [2021-01-21 #39](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-21)
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2021-01-21 #39](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-21)
 - [2021-01-14 #38](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-14)
 - [2020-12-08 #37](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-12-08) Tech Conf Meeting
 - [2020-12-03 #36](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-12-03)
