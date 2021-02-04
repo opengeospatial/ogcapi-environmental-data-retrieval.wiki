@@ -22,12 +22,13 @@ The OGC Technical Committee on the 11 December 2020 voted to hold an electronic 
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
 
+- [2021-02-11 #42](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-11)
 - [2021-02-04 #41](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-04)
-- [2021-01-28 #40](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-28)
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2021-01-28 #40](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-28)
 - [2021-01-21 #39](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-21)
 - [2021-01-14 #38](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-14)
 - [2020-12-08 #37](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2020-12-08) Tech Conf Meeting
