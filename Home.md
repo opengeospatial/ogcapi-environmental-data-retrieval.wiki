@@ -71,5 +71,9 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 </p>
 </details>
 
+## Outreach
+
+As well as past presentations and hackathons, future opportunities to present the EDR API and the other OGC APIs are being listed [here](https://docs.google.com/forms/d/11HalQyHESsn8aPh3A6PJsFaqtgmzMvRHEMMr2NAaW08).
+
 ## Future Work
 [Future Work](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Future-Work) placeholder
