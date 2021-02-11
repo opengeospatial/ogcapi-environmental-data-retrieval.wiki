@@ -83,5 +83,7 @@ During 8-10 February 2021, there will be a presentation and demo at the ECMWF vi
 
 OGC API-EDR people, implementations and [server-side data](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/blob/master/implementations.adoc) will be involved in the joint [OGC-OSGeo-ApacheSF Sprint 2021](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021) held virtually from 17 to 19 February 2021. They will probably be working on [these topics](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/issues/2).
 
+There will be a Moving Feature Summit in either June or September 2021. As the `trajectory` query used in the EDR API uses the same logical definition, it may be a good opportunity to explore intreroperability of these standards.
+
 ## Future Work
 [Future Work](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Future-Work) placeholder
