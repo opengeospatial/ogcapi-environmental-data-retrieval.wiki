@@ -19,7 +19,7 @@ A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized 
 
 The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard. The vote will conclude on the 8 March 2021.
 
-A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed.
+A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021.
 
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
