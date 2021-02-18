@@ -1,5 +1,5 @@
 ### NO vote comments
-* Devys, Emmanuel 	Institut National de l'information geographique et forestiere (IGN) 	No
+* Institut National de l'information geographique et forestiere (IGN) 	No
 
 We can see the interest of this (Simple) API for Spatio-Temporal Resource Retrieval API, but we are facing some confusion (and potentially conflicts) with other environmental data and other features API in the OGC. The coherence / relations with STa, Observations API , Coverages and Moving features should be considered and clarified in this document. If this is done, we are happy to change our vote to YES.
 Our general and detailed comments supporting this vote are the following:
@@ -28,7 +28,7 @@ Note: There is also another ISO 19107:2003 for instance (which is probably not a
 
 C.3: Example to be included
 
-* Uslaender, Thomas 	Fraunhofer-Gesellschaft  	No 	
+* Fraunhofer-Gesellschaft  	No 	
 
 Instead of trying to contribute to overcome the missing interoperability between OPC API and SensorThings API, this specification increases their divergence as it aims at resolving already resolved requirements of the environmental domain (such as sensor data management) in a different, incompatible manner. See detailed comment at https://portal.ogc.org/files/?artifact_id=96471 .
 
@@ -36,14 +36,14 @@ Instead of trying to contribute to overcome the missing interoperability between
 No comments
 
 ### Yes Votes
-* Ahola, Ryan 	GeoConnections - Natural Resources Canada 	Yes 	
+* GeoConnections - Natural Resources Canada 	Yes 	
 
 Noting concerns about the name of the standard through internal NRCan discussions and those put forward by other voting members. How can the name reflect potentially broader uses of the API?
 
-* van den Brink, Linda 	Geonovum  	Yes 	
+* Geonovum  	Yes 	
 
 Consider renaming the standard, as the term 'environmental' does not seem to cover the scope. Any spatio-temporal data could be exposed using an EDR API. As I see it, it provides a way to find and retrieve spatio-temporal data using different subsetting techniques, making it convenient for users to select the subset of the data they need.
 
-* Lopes, Cristiano 	European Space Agency (ESA) 	Yes 	
+* European Space Agency (ESA) 	Yes 	
 
 Perhaps it could be made clear that this work for any sort of data and not only Environmental...
