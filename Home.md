@@ -24,12 +24,12 @@ A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-og
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
 
+- [2021-02-25 #44](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-25)
 - [2021-02-18 #43](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-18)
-- [2021-02-11 #42](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-11)
 
 <details><summary>Older meetings</summary>
 <p>
-
+- [2021-02-11 #42](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-11)
 - [2021-02-04 #41](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-02-04)
 - [2021-01-28 #40](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-28)
 - [2021-01-21 #39](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-01-21)
