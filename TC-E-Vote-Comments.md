@@ -13,10 +13,14 @@ From 7.1, “EDR API can be considered a 'Sampling API'” (though the sampling 
 
 IGN had a similar comment during the RFC, and the answer, together with an interesting explanation, was that it was unnecessary to add a definition for “Environmental Data resource”. In the response, “the API can be used with any data that has consistent space-time coordinates and may be non-environmental data.”
 As environmental data resource goes far beyond what is specified or exemplified in this specification, we suggest:
-1- Either to avoid the use of this term in the title and the content of this specification, and possibly replace it by Spatio-Temporal Resource.
-2- Or to clearly indicate in the scope and in the definition of “Environmental Data resource” that that the API may be used with “non-environmental data”.
+
+1 - Either to avoid the use of this term in the title and the content of this specification, and possibly replace it by Spatio-Temporal Resource.
+
+2 - Or to clearly indicate in the scope and in the definition of “Environmental Data resource” that that the API may be used with “non-environmental data”.
+
 One proposal for renaming of this API is “Spatio-Temporal Resource (Simple) Retrieval API”.
 This is a key and major issue.
+
 Coherence / Relationship with other OGC APIs: This specification discusses and exemplifies the potential use for Observation, Features of interest and Coverages (on basis of Coverage-JSON), and compares with SOS and WCS. However there is clearly an overlap with emergent Coverages API and the revision of STA for OGC API alignment. There should be a section (or an annex) for the relationship with other OGC APIs summarizing the relations with other OGC API standards, including OGC API Features, Moving feature access and STA with which there is a significant overlap.
 If not, this specification will introduce overlap conflicts with Coverage, Observation, STA and Moving Feature access APIs, and this will be a source of confusion in the new generation of OGC APIs.
 
