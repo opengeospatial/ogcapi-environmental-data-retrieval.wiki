@@ -6,21 +6,6 @@ While the Environmental Data Retrieval API Standards Working Group (EDR SWG) is 
 - Visit the portal [project page](https://portal.opengeospatial.org/?m=projects&a=view&project_id=627) and make sure you have subscribed to the email list.
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/Environmental-Data-Retrieval-API).
 
-## Progress
-The WG had a virtual Hackathon/Sprint in March 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/EDR-API-Sprint). The [final report](https://github.com/opengeospatial/EDR-API-Sprint/blob/master/EDR-API-Sprint-ER/20-032.pdf) is also on the [OGC Portal](https://portal.ogc.org/files/?artifact_id=93357&version=1).
-
-[OGC Architecture Board Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review) was held on Tuesday 28 July 2020.
-
-The [draft standard](http://mail.opengeospatial.org/lists/lt.php?tid=fR4GDQdRBVReAR1RUwtWSFADDlYZCQYFUBkAUlFbCwJWBwRWBwFKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) was [released by OGC](https://www.ogc.org/pressroom/pressreleases/3280?utm_source=phplist759&utm_medium=email&utm_content=HTML&utm_campaign=OGC+seeks+public+comment+on+new+OGC+API+for+Environmental+Data+Retrieval) for [public comment](http://mail.opengeospatial.org/lists/lt.php?tid=fR4AUFQAB1VQUh0GAwxYSFBUUQQZUQlRVhlbXwBRC1QMUAYNVVZKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) on 27 August 2020. The comment period closed on 28 September 2020.
-
-A number of example implementations are available and details of them can be found [here](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/Implementations.md).
-
-A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There was a public Webinar beforehand on Wednesday 4 November 2020. 
-
-The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard. There are [several comments](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/TC-E-Vote-Comments) on the proposed standard. The vote will conclude on the 8 March 2021.
-
-A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021.
-
 ## Meetings 
 Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [EDR API project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
 
@@ -74,6 +59,21 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 </p>
 </details>
+
+## Progress
+The WG had a virtual Hackathon/Sprint in March 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/EDR-API-Sprint). The [final report](https://github.com/opengeospatial/EDR-API-Sprint/blob/master/EDR-API-Sprint-ER/20-032.pdf) is also on the [OGC Portal](https://portal.ogc.org/files/?artifact_id=93357&version=1).
+
+[OGC Architecture Board Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review) was held on Tuesday 28 July 2020.
+
+The [draft standard](http://mail.opengeospatial.org/lists/lt.php?tid=fR4GDQdRBVReAR1RUwtWSFADDlYZCQYFUBkAUlFbCwJWBwRWBwFKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) was [released by OGC](https://www.ogc.org/pressroom/pressreleases/3280?utm_source=phplist759&utm_medium=email&utm_content=HTML&utm_campaign=OGC+seeks+public+comment+on+new+OGC+API+for+Environmental+Data+Retrieval) for [public comment](http://mail.opengeospatial.org/lists/lt.php?tid=fR4AUFQAB1VQUh0GAwxYSFBUUQQZUQlRVhlbXwBRC1QMUAYNVVZKAABbAgMAClhIUgQPVRkEAAIMGVhVAVcVVgwEAQRQB1NWUldSGVALVlJdVgcEGVIJBlQZDQcFUhUPBFsIGVZbBQZTUQkBBwpTBw) on 27 August 2020. The comment period closed on 28 September 2020.
+
+A number of example implementations are available and details of them can be found [here](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/blob/master/Implementations.md).
+
+A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There was a public Webinar beforehand on Wednesday 4 November 2020. 
+
+The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard. There are [several comments](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/TC-E-Vote-Comments) on the proposed standard. The vote will conclude on the 8 March 2021.
+
+A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021.
 
 ## Outreach
 
