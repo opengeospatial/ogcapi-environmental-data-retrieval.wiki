@@ -79,9 +79,9 @@ A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-og
 
 As well as past presentations and hackathons, future opportunities to present the EDR API and the other OGC APIs are being listed [here](https://docs.google.com/forms/d/11HalQyHESsn8aPh3A6PJsFaqtgmzMvRHEMMr2NAaW08).
 
-During 8-10 February 2021, there will be a presentation and demo at the ECMWF virtual [Workshop on Weather and Climate in the Cloud](https://events.ecmwf.int/event/211/timetable/).
+During 8-10 February 2021, there was a presentation and demo at the ECMWF virtual [Workshop on Weather and Climate in the Cloud](https://events.ecmwf.int/event/211/timetable/).
 
-OGC API-EDR people, implementations and [server-side data](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/blob/master/implementations.adoc) will be involved in the joint [OGC-OSGeo-ApacheSF Sprint 2021](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021) held virtually from 17 to 19 February 2021. They will probably be working on [these topics](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/issues/2).
+OGC API-EDR people, implementations and [server-side data](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/blob/master/implementations.adoc) were involved in the joint [OGC-OSGeo-ApacheSF Sprint 2021](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021) held virtually from 17 to 19 February 2021. They intended to work on [these topics](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/issues/2).
 
 There will be a Moving Feature Summit in either June or September 2021. As the `trajectory` query used in the EDR API uses the same logical definition, it may be a good opportunity to explore interoperability of these standards.
 
