@@ -23,7 +23,7 @@ The API should follow [W3C Spatial Data on the Web Best Practices](https://www.w
 
 * [OGC API - Features - Part 1: Core](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html)
 
-* [OpenAPI Version 3](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.1.md)
+* [OpenAPI Version 3.0](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.1.md)
 
 * [WKT Well Known Text](http://portal.opengeospatial.org/files/?artifact_id=25355) (see Sections 6 and 7) 
 
