@@ -5,7 +5,7 @@
 This document outlines EDR support of the design principles put forth as part of the [OGC Web API Guidelines](https://github.com/opengeospatial/OGC-Web-API-Guidelines).
 
 - [x]  Principle #1 – Don’t Reinvent
-  - adopts concepts from OGC API - Common (collections, datetime query parameter) and OGC API - Features (`/collections/{collectionId}/items`)
+  - adopts concepts from OGC API - Common (collections, datetime query parameter) and OGC API - Features (`/collections/{collectionId}/items`) and uses WKT and ISO8601 for most syntax
 - [x]  Principle #2 – Keep the API Simple and Intuitive
   - allows for minimal compliant implementation (1 query type)
   - provides interaction with minimal domain knowledge
@@ -40,8 +40,8 @@ This document outlines EDR support of the design principles put forth as part of
   - supports OpenAPI for API documentation
 - [x]  Principle #16 - Use well-known identifiers
   - provides media types and link relations that are based on IANA and extended per the OGC Definitions Server
-- [ ]  Principle #17 - Use explicit relations
-  - ?
+- [x]  Principle #17 - Use explicit relations
+  - The primary function is query and a single response. Links to associated resources describing the query response are explicit (have we got there yet?)
 - [x]  Principle #18 - Support W3C Cross-Origin Resource Sharing
   - CORS is supported (See 10.4)
 - [x]  Principle #19 - Resource encodings
