@@ -12,7 +12,7 @@ This document outlines EDR support of the design principles put forth as part of
   - provide query types as convenience / shortcuts to common subsetting patterns
 - [x]  Principle #3 - Use Well-Known Resource Types
   - provides a resource agnostic and inclusive API
-- [ ]  Principle #4 – Construct consistent URIs
+- [x]  Principle #4 – Construct consistent URIs
   - adopts collection of resources principle
     - `/collections/{collectionId}/items`
     - `/collections/{collectionId}/{queryType}`
