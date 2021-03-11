@@ -74,7 +74,9 @@ A number of example implementations are available and details of them can be fou
 
 A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized using another [GitHub repo](https://github.com/opengeospatial/OGCAPI-EDR-Sprint2). There was a public Webinar beforehand on Wednesday 4 November 2020. 
 
-The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard. There are [several comments](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/TC-E-Vote-Comments) on the proposed standard. The vote will conclude on the 8 March 2021.
+The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard. There are [several comments](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/TC-E-Vote-Comments) on the proposed standard. The vote concluded on the 8 March 2021: quorum acheived, 23 YES votes, 4 NO votes, 8 Abstain. The candidate standard will now be considered by the OGC Planning Committee on 30 March 2021.
+
+**Note:** A name change is possible.
 
 A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021.
 
