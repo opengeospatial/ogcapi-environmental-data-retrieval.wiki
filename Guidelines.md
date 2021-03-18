@@ -5,7 +5,7 @@ The API should use [Candidate OGC-API-Common-Part 2: Collections](https://github
 
 The API should be compatible with [OGC API-Features-Part 1: Core](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html)
 
-The API should follow the [22 principles of the OGC Web API Guidelines](https://github.com/opengeospatial/OGC-Web-API-Guidelines/issues)
+The API should follow the [OGC Web API Guidelines](https://github.com/opengeospatial/OGC-Web-API-Guidelines)
 
 The API should adhere to [OGC Policy on Naming of OGC API Standards, Repositories & Specification Elements](https://portal.ogc.org/files/?artifact_id=94196&version=1)
 
