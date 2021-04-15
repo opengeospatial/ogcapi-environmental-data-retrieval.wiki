@@ -12,9 +12,7 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 - [2021-04-15 #50](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-03-15)
 - [2021-04-08 #49](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-03-08)
 
-<details><summary>Older meetings</summary>
-
-
+<summary>Older meetings</summary>
 - [2021-03-26 #48](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-03-26) At OGC Member Meeting
 - [2021-03-18 #47](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-03-18)
 - [2021-03-11 #46](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-03-11)
