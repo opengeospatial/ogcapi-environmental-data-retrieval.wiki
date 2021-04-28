@@ -88,7 +88,7 @@ The OGC Technical Committee on the 11 December 2020 voted to hold an electronic 
 
 In the Plannning Committee, there was: a comprehensive discussion; agreement to not change the name of the standard; recognition that there may be need for a more generic spatio-temporal data retrieval API in the future as part of the OGC API suite; and the standard was **Approved with No Objections To Unanimous Consent**.
 
-A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021.
+A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021 using the open source test suite generator [TeamEngine](https://github.com/opengeospatial/teamengine).
 
 ## Outreach
 
