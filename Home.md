@@ -86,7 +86,7 @@ A second virtual Hackathon/Sprint was held 9-10 November 2020. It was organized 
 
 The OGC Technical Committee on the 11 December 2020 voted to hold an electronic vote of all its Technical Members to recommend the current specification as a full standard. There are [several comments](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/TC-E-Vote-Comments) on the proposed standard. The vote concluded on the 8 March 2021: quorum achieved, 23 YES votes, 4 NO votes, 8 Abstain. The candidate standard was considered by the OGC Planning Committee on 30 March 2021.
 
-In the Planning Committee, there was: a comprehensive discussion; agreement to not change the name of the standard; recognition that there may be need for a more generic spatio-temporal data retrieval API in the future as part of the OGC API suite; and the standard was **Approved with No Objections To Unanimous Consent**.
+In the Planning Committee, there was: a comprehensive discussion; agreement to not change the name of the standard; recognition that there may be need for a more generic spatio-temporal data retrieval API in the future as part of the OGC API suite; and the standard was **Approved with No Objections To Unanimous Consent**. As of 28 April 2021, the standard is being edited for formal publication.
 
 A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021 using the open source test suite generator [TeamEngine](https://github.com/opengeospatial/teamengine).
 
