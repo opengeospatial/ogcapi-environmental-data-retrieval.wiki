@@ -11,16 +11,17 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
  
-- [2021-05-13 #53](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-05-13)
+- [2021-05-27 #54](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-05-27)
 
 Last
 
-- [2021-04-29 #52](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-04-29)
-- [2021-04-22 #51](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-04-22)
+- [2021-05-13 #53](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-05-13)
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2021-04-29 #52](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-04-29)
+- [2021-04-22 #51](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-04-22)
 - [2021-04-15 #50](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-04-15)
 - [2021-04-08 #49](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-04-08)
 - [2021-03-26 #48](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-03-26) At OGC Member Meeting
@@ -100,11 +101,11 @@ During 8-10 February 2021, there was a presentation and demo at the ECMWF virtua
 
 OGC API-EDR people, implementations and [server-side data](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/blob/master/implementations.adoc) were involved in the joint [OGC-OSGeo-ApacheSF Sprint 2021](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021) held virtually from 17 to 19 February 2021. They intended to work on [these topics](https://github.com/opengeospatial/joint-ogc-osgeo-asf-sprint-2021/issues/2).
 
-There will be OGC API Sprints/Hackathons in May and June 2021, focusing on Maps/Styles/Tiles and COverages/Processes respectively. These may be an opportunity to explore the interoperability of the EDR API with these proposed APIs. 
+There will be OGC API Sprints/Hackathons in May and June 2021, focusing on Maps/Styles/Tiles and Coverages/Processes/Routes/GeoPose respectively. These may be an opportunity to explore the interoperability of the EDR API with these proposed APIs. 
 
-There will probably be an OGC API SPrint/Hackathon focusing on the EDR API in September 2021. 
+There will probably be an OGC API Sprint/Hackathon focusing on the EDR API in September 2021. 
 
-There will also be a Moving Feature Summit in either June or September 2021. As the `trajectory` query used in the EDR API uses the same logical definition, it may be a good opportunity to explore interoperability of these standards.
+There will also be a Moving Features Summit in either June or September 2021. As the `trajectory` query used in the EDR API uses the same logical definition, it may be a good opportunity to explore interoperability of these standards.
 
 ## Future Work
 [Future Work](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Future-Work) placeholder
