@@ -2,5 +2,5 @@
 ### [Repo](https://github.com/opengeospatial/Environmental-Data-Retrieval-API)  
 ### [Issues](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/issues)  
 ### [Portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=627)  
-### [Implementations](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/Example-Environmental-Data-Retrieval-API-Implementations)
+### [Implementations](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/tree/master/implementations)
 ### [OAB-Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review)
