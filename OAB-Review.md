@@ -17,7 +17,7 @@
 
    4.3 A case that would NOT work: retrieve the 997th Single Nucleotide Polymerase mutation from a sample of Y-DNA, or readout a specific AGCT codon.
 
-5. There are several implementations tracking the standard (Mark Burgoyne Met Office prototype, US NWS demsonstrator, ESRI facade on ArcImage Server, Met Office production code, IBL both community and commercial implementations). Also interests to implement from several meteorological services and one oceanographic service.
+5. There are several implementations tracking the standard (Mark Burgoyne Met Office prototype, US NWS demonstrator, ESRI facade on ArcImage Server, Met Office production code, IBL both community and commercial implementations). Also interests to implement from several meteorological services and one oceanographic service.
 
 6. Technical content of queries been very stable for several weeks. Future technical content is known (ensembles, derived data, control over retrieval process, ...) 
 
