@@ -1,6 +1,11 @@
-### *** Work in Progress ***
+# *** Work in Progress ***
 
-# Template
+The following examples provide sample EDR paths, some context for what resource the URL path locates, and some idealized sample JSON. These are intended to give a developer or analyst specific details regarding how the EDR API works with various data types.
+
+## Contents
+- [All EDR APIs](#all-edr-apis)
+
+# Template `{the following section is for development of new ones}`
 
 _High level summary of the technical use cases shown in the example._
 
@@ -41,6 +46,18 @@ An additional query endpoint on the same collection
 ## `/collections/{collectionID}/.../{...}`
 
 maybe explain a little more here.
+
+# All EDR APIs
+
+All EDR APIs will have the following two end points.
+
+## `/`
+
+Provides basic information about the API
+
+## `/collections`
+
+Lists all collections including collection info.
 
 # Monitoring Station Data
 
