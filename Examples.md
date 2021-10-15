@@ -4,6 +4,19 @@ The following examples provide sample EDR paths, some context for what resource 
 
 ## Contents
 - [All EDR APIs](#all-edr-apis)
+- [Monitoring Station Data](#monitoring-station-data)
+
+***
+
+## To Be Added
+> A climate model or weather reanalysis might be accessed at a point or within a bounding rectangle.
+> Geospatial gridded data such as a digital elevation model might be accessed along a transect.
+> Weather information from meteorological stations might be queried within a specified polygon.
+> An ensemble of forecast model data might be accessed for a specific location.
+> Information from a hydrologic sensor might be found spatially or accessed by ID.
+
+***
+
 
 # Template `{the following section is for development of new ones}`
 
