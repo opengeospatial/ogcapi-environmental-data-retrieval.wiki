@@ -71,6 +71,249 @@ Provides basic information about the API
 
 Lists all collections including collection info.
 
+# Weather reanalysis
+
+In this example, a simple weather reanalysis dataset is made available via EDR. 
+A person may want to access a daily timeseries of precipitation and min/max
+temperature for some time period for a point or polygonal area. For this 
+example, the University of Idaho GridMet dataset has been used for inspiration.
+
+## `/collections/{collectionID}`
+
+The collection document includes the following elements:
+
+- links: links to other representations of this document.
+- collections: information about the current collection.
+  - id: the `id` in the `{collectionID}` parameter of the current resource path
+  - title: a title for the collection
+  - description: an extended description of the collection
+  - keywords: useful keywords for cataloging
+  - extent: a bounding extent
+  - crs: the coordinate reference system(s) supported by the collection
+  - distanceunits: the distance units used by the collection
+  - outputformat: supported output formats of the collection
+  - parameters: parameters available from the collection
+  - links: paths available relative to the collection
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+  {
+    "links": [
+      {
+        "href": "http://www.example.org/edr/collections/",
+        "hreflang": "en",
+        "rel": "self",
+        "type": "application/json"
+      },
+      {
+        "href": "http://www.example.org/edr/collections/",
+        "hreflang": "en",
+        "rel": "alternate",
+        "type": "text/html"
+      },
+      {
+        "href": "http://www.example.org/edr/collections/",
+        "hreflang": "en",
+        "rel": "alternate",
+        "type": "application/xml"
+      }
+    ],
+    "collections": [
+      {
+        "id": "gridmet",
+        "title": "Gridded Meteorological Data",
+        "description": "Gridded historical meteorological data from the University of Idaho GridMet dataset",
+        "keywords": [
+          "temperature",
+          "precipitation",
+          "daily",
+          "weather"
+        ],
+        "extent": {
+          "spatial": {
+            "bbox": [
+              -15.0,
+              48.0,
+              5.0,
+              62.0
+            ],
+            "crs": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.01745329251994328,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+          },
+          "temporal": {
+            "interval": [
+              "1979-01-01T00:00:00Z/2021-11-26T00:00:00Z"
+            ],
+            "trs": "TIMECRS[\"DateTime\",TDATUM[\"Gregorian Calendar\"],CS[TemporalDateTime,1],AXIS[\"Time (T)\",future]"
+          }
+        },
+        "crs": [
+          {
+            "name": "CRS84",
+            "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.01745329251994328,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+          }
+        ],
+        "distanceunits": [
+          "km",
+          "miles"
+        ],
+        "outputformat": [
+          {
+            "name": "NetCDF"
+          },
+          {
+            "name": "CoverageJSON"
+          }
+        ],
+        "parameters": {
+          "minimum_temperature": {
+            "type": "Parameter",
+            "description": {
+              "en": "Minimum Daily Temperature"
+            },
+            "unit": {
+              "label": {
+                "en": "Degrees C"
+              },
+              "symbol": {
+                "value": "C",
+                "type": "http://www.example.org/edr/metadata/units/c"
+              }
+            },
+            "observedProperty": {
+              "id": "http://www.example.org/edr/metadata/obsprop/min_temp",
+              "label": {
+                "en": "Minimum Daily Temperature"
+              }
+            },
+            "measurementType": {
+              "method": "minimum",
+              "period": "P1D"
+            }
+          },
+          "maximum_temperature": {
+            "type": "Parameter",
+            "description": {
+              "en": "Maximum Daily Temperature"
+            },
+            "unit": {
+              "label": {
+                "en": "Degrees C"
+              },
+              "symbol": {
+                "value": "C",
+                "type": "http://www.example.org/edr/metadata/units/c"
+              }
+            },
+            "observedProperty": {
+              "id": "http://www.example.org/edr/metadata/obsprop/max_temp",
+              "label": {
+                "en": "Maximum Daily Temperature"
+              }
+            },
+            "measurementType": {
+              "method": "maximum",
+              "period": "P1D"
+            }
+          },
+          "precipitation": {
+            "type": "Parameter",
+            "description": {
+              "en": "Total Daily Precipitation"
+            },
+            "unit": {
+              "label": {
+                "en": "mm"
+              },
+              "symbol": {
+                "value": "mm",
+                "type": "http://www.example.org/edr/metadata/units/mm"
+              }
+            },
+            "observedProperty": {
+              "id": "http://www.example.org/edr/metadata/obsprop/daily_precip",
+              "label": {
+                "en": "Total Daily Precipitation"
+              }
+            },
+            "measurementType": {
+              "method": "sum",
+              "period": "P1D"
+            }
+          }
+        },
+        "links": [
+          {
+            "href": "http://www.example.org/service-doc",
+            "hreflang": "en",
+            "rel": "service-doc",
+            "type": "text/html",
+            "title": "Service Documentation"
+          },
+          {
+            "href": "http://www.example.org/license",
+            "hreflang": "en",
+            "rel": "license",
+            "type": "text/html",
+            "title": "license"
+          },
+          {
+            "href": "http://www.example.org/edr/collections/gridmet/position",
+            "hreflang": "en",
+            "rel": "data",
+            "type": "position",
+            "title": "position"
+          },
+          {
+            "href": "http://www.example.org/edr/collections/gridmet/radius",
+            "hreflang": "en",
+            "rel": "data",
+            "type": "radius",
+            "title": "radius"
+          },
+          {
+            "href": "http://www.example.org/edr/collections/gridmet/area",
+            "hreflang": "en",
+            "rel": "data",
+            "type": "area",
+            "title": "area"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</p>
+</details>
+
+## `/collections/{collectionID}/...`
+
+_Summarize the query pattern of the example in a few sentences_
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+ "paste your example response document here"
+}
+```
+
+</p>
+</details>
+
+## `/collections/{collectionID}/...`
+
+An additional query endpoint on the same collection 
+
+## `/collections/{collectionID}/.../{...}`
+
+maybe explain a little more here.
+
 # Monitoring Station Data
 
 This mockup is intended to provide a minimal example of the Environmental Data Retrieval API used with a network of monitoring station data that can provide data as timeseries. 
