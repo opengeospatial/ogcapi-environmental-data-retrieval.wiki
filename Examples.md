@@ -290,9 +290,11 @@ The collection document includes the following elements:
 </p>
 </details>
 
-## `/collections/{collectionID}/...`
+## `/collections/{collectionID}/position`
 
-_Summarize the query pattern of the example in a few sentences_
+The position query provides access to the collection data at a given position for a defined set of parameters and time range. 
+
+`/collections/gridmet/position?coords=POINT(-90,40)&datetime=2018-02-12T00:00:00Z/2018-02-15T00:00:00Z&parameter-name=precipitation,minimum_temperature,maximum_temperature&f=CoverageJSON`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
@@ -306,9 +308,23 @@ _Summarize the query pattern of the example in a few sentences_
 </p>
 </details>
 
-## `/collections/{collectionID}/...`
+## `/collections/{collectionID}/area`
 
-An additional query endpoint on the same collection 
+The area query provides access to the collection data in a given polygonal area for a defined set of parameters and time range. 
+
+`/collections/gridmet/area?coords=POLYGON((-90 40,-88 40,-88 38,-90 38,-90 40))&datetime=2018-02-12T00:00:00Z/2018-02-15T00:00:00Z&parameter-name=precipitation,minimum_temperature,maximum_temperature&f=CoverageJSON`
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+ "paste your example response document here"
+}
+```
+
+</p>
+</details>
 
 ## `/collections/{collectionID}/.../{...}`
 
