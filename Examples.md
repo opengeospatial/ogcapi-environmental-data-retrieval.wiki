@@ -470,10 +470,6 @@ The area query provides access to the collection data in a given polygonal area 
 </p>
 </details>
 
-## `/collections/{collectionID}/.../{...}`
-
-maybe explain a little more here.
-
 # Monitoring Station Data
 
 This mockup is intended to provide a minimal example of the Environmental Data Retrieval API used with a network of monitoring station data that can provide data as timeseries. 
