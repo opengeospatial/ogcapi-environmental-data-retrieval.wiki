@@ -4,6 +4,7 @@ The following examples provide sample EDR paths, some context for what resource 
 
 ## Contents
 - [All EDR APIs](#all-edr-apis)
+- [Weather reanalysis](#weather-reanalysis)
 - [Hydrologic Monitoring Station Data](#monitoring-station-data)
 
 ***
