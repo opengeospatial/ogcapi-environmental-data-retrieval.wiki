@@ -16,18 +16,17 @@ Next
 Last
 
 - [2022-01-20 #68](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-01-20)
-OGC TC Members Meeting
 
 <details><summary>Older meetings</summary>
 <p>
 
-- [2021-12-09 #67](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-12-09) at the 
+- [2021-12-09 #67](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-12-09) at the OGC Members Meeting
 - [2021-12-02 #66](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-12-02)
 - [2021-11-11 #65](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-11-11)
 - [2021-10-28 #64](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-10-28)
 - [2021-10-14 #63](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-10-14)
 - [2021-09-30 #62](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-09-30)
-- [2021-09-13 #61](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-09-13) at OGC Members Meeting
+- [2021-09-13 #61](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-09-13) at the OGC Members Meeting
 - [2021-09-09 #60](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-09-09)
 - [2021-08-26 #59](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-08-26)
 - [2021-07-29 #58](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2021-07-29)
