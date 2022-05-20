@@ -250,3 +250,12 @@ Provides access to timeseries data for monitoring locations. These can be discov
 ## `/collections/{collectionID}/locations/{featureID}`
 
 Provides access to the timeseries data for a particular monitoring location with EDR query parameters to filter on parameter and time.
+
+# May 2022 OGC API Space Partitions sprint
+
+See issue https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/issues/373
+
+A prototype is implemented in pygeoapi in https://github.com/tomkralidis/pygeoapi/tree/ogc-edr-sprint-2022-05
+
+<img width="1226" alt="Screen Shot 2022-05-19 at 21 26 50" src="https://user-images.githubusercontent.com/910430/169430348-884ede5b-8045-4f1d-846b-d676b4251505.png">
+<img width="1189" alt="Screen Shot 2022-05-19 at 21 27 06" src="https://user-images.githubusercontent.com/910430/169430354-f7ea73cd-eb04-4187-bd7d-7d4b5cd8166b.png">
