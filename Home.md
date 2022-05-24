@@ -119,6 +119,11 @@ The [OGC API-EDR Standard](https://www.ogc.org/standards/ogcapi-edr) was publish
 
 A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) is being developed in 2021 using the open source test suite generator [TeamEngine](https://github.com/opengeospatial/teamengine).
 
+A formal Corrigendum, V1.0.1, has been approved and will be published in 2022.
+
+## FAQ
+[Frequently Asked Questions] pages are being established and will help define some Best Practices. 
+
 ## Outreach
 
 As well as past presentations and hackathons, future opportunities to present the EDR API and the other OGC APIs are being listed [here](https://docs.google.com/forms/d/11HalQyHESsn8aPh3A6PJsFaqtgmzMvRHEMMr2NAaW08).
