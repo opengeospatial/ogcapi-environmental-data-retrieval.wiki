@@ -122,7 +122,7 @@ A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-og
 A formal Corrigendum, V1.0.1, has been approved and will be published in 2022.
 
 ## FAQ
-[Frequently Asked Questions] pages are being established and will help define some Best Practices. 
+[Frequently Asked Questions](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/FAQ) pages are being established and will help define some Best Practices. 
 
 ## Outreach
 
