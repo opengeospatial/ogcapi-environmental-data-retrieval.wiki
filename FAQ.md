@@ -1,4 +1,4 @@
-## Frequently Asked Questions (FAQs)
+## Frequently Asked Questions
 
 * Should I use the OGC API-Features or the OGC API-EDR standard?
 
