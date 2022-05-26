@@ -5,6 +5,7 @@ The following examples provide sample EDR paths, some context for what resource 
 ## Contents
 - [All EDR APIs](#all-edr-apis)
 - [Weather reanalysis](#weather-reanalysis)
+- [Digital Elevation Model](#digital-elevation-model)
 - [Hydrologic Monitoring Station Data](#monitoring-station-data)
 
 ***
@@ -469,6 +470,184 @@ The area query provides access to the collection data in a given polygonal area 
 
 </p>
 </details>
+
+# Digital Elevation Model
+
+Retrieval of values from a gridded data source at a point, along a transect, or within a polygonal area is common when working with either continuous or categorical data sources. In this example, the EDR `collection` is a digital elevation model which represents land elevation on a rectilinear "raster" grid. Retrieval of elevation from such a data set along a transect, such as a cross section through a river valley is very common.  
+
+## `/collections/dem`
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+  {
+    "links": [
+      {
+        "href": "http://www.example.org/edr/collections/",
+        "hreflang": "en",
+        "rel": "self",
+        "type": "application/json"
+      },
+      {
+        "href": "http://www.example.org/edr/collections/",
+        "hreflang": "en",
+        "rel": "alternate",
+        "type": "text/html"
+      },
+      {
+        "href": "http://www.example.org/edr/collections/",
+        "hreflang": "en",
+        "rel": "alternate",
+        "type": "application/xml"
+      }
+    ],
+    "collections": [
+      {
+        "id": "dem",
+        "title": "Digital Elevation Model Example",
+        "description": "Example Gridded Digital Elevation Model Collection",
+        "keywords": [
+          "elevation"
+        ],
+        "extent": {
+          "spatial": {
+            "bbox": [
+              -15.0,
+              48.0,
+              5.0,
+              62.0
+            ],
+            "crs": "GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],TOWGS84[0,0,0,0,0,0,0],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]]"
+          }
+        },
+        "crs": [
+          {
+            "name": "NAD83 + NAVD88 height",
+            "wkt": "COMPD_CS[\"NAD83 + NAVD88 height\",GEOGCS[\"NAD83\",DATUM[\"North_American_Datum_1983\",SPHEROID[\"GRS 1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],TOWGS84[0,0,0,0,0,0,0],AUTHORITY[\"EPSG\",\"6269\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4269\"]],VERT_CS[\"NAVD88 height\",VERT_DATUM[\"North American Vertical Datum 1988\",2005,AUTHORITY[\"EPSG\",\"5103\"],EXTENSION[\"PROJ4_GRIDS\",\"g2012a_conus.gtx,g2012a_alaska.gtx,g2012a_guam.gtx,g2012a_hawaii.gtx,g2012a_puertorico.gtx,g2012a_samoa.gtx\"]],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Up\",UP],AUTHORITY[\"EPSG\",\"5703\"]],AUTHORITY[\"EPSG\",\"5498\"]]"
+          }
+        ],
+        "distanceunits": [
+          "km",
+          "miles"
+        ],
+        "outputformat": [
+          {
+            "name": "geotiff"
+          },
+          {
+            "name": "CoverageJSON"
+          }
+        ],
+        "parameters": {
+          "elevation": {
+            "type": "Parameter",
+            "description": {
+              "en": "NAVD88 Elevation"
+            },
+            "unit": {
+              "label": {
+                "en": "Meters"
+              },
+              "symbol": {
+                "value": "m",
+                "type": "http://www.example.org/edr/metadata/units/m"
+              }
+            },
+            "observedProperty": {
+              "id": "http://www.example.org/edr/metadata/obsprop/elevation",
+              "label": {
+                "en": "land surface elevation"
+              }
+            },
+            "measurementType": {
+              "method": "mean"
+            }
+          },
+        "links": [
+          {
+            "href": "http://www.example.org/service-doc",
+            "hreflang": "en",
+            "rel": "service-doc",
+            "type": "text/html",
+            "title": "Service Documentation"
+          },
+          {
+            "href": "http://www.example.org/license",
+            "hreflang": "en",
+            "rel": "license",
+            "type": "text/html",
+            "title": "license"
+          },
+          {
+            "href": "http://www.example.org/edr/collections/dem/position",
+            "hreflang": "en",
+            "rel": "data",
+            "type": "position",
+            "title": "position"
+          },
+          {
+            "href": "http://www.example.org/edr/collections/dem/radius",
+            "hreflang": "en",
+            "rel": "data",
+            "type": "radius",
+            "title": "radius"
+          },
+          {
+            "href": "http://www.example.org/edr/collections/dem/area",
+            "hreflang": "en",
+            "rel": "data",
+            "type": "area",
+            "title": "area"
+          },
+          {
+            "href": "http://www.example.org/edr/collections/dem/trajectory",
+            "hreflang": "en",
+            "rel": "data",
+            "type": "trajectory",
+            "title": "trajectory"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</p>
+</details>
+
+## `/collections/dem/area`
+
+In the area query, the server will return a geotiff or CoverageJSON response. 
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+ "paste your example response document here"
+}
+```
+
+</p>
+</details>
+
+## `/collections/dem/trajectory`
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+ "paste your example response document here"
+}
+```
+
+</p>
+</details>
+
 
 # Monitoring Station Data
 
