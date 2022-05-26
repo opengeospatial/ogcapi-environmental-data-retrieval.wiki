@@ -79,7 +79,7 @@ A person may want to access a daily timeseries of precipitation and min/max
 temperature for some time period for a point or polygonal area. For this 
 example, the University of Idaho GridMet dataset has been used for inspiration.
 
-## `/collections/{collectionID}`
+## `/collections/gridmet`
 
 The collection document includes the following elements:
 
@@ -291,7 +291,7 @@ The collection document includes the following elements:
 </p>
 </details>
 
-## `/collections/{collectionID}/position`
+## `/collections/gridmet/position`
 
 The position query provides access to the collection data at a given position for a defined set of parameters and time range. 
 
@@ -378,7 +378,7 @@ The position query provides access to the collection data at a given position fo
 </p>
 </details>
 
-## `/collections/{collectionID}/area`
+## `/collections/gridmet/area`
 
 The area query provides access to the collection data in a given polygonal area for a defined set of parameters and time range. 
 
