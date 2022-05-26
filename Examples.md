@@ -474,7 +474,7 @@ The area query provides access to the collection data in a given polygonal area 
 
 This mockup is intended to provide a minimal example of the Environmental Data Retrieval API used with a network of monitoring station data that can provide data as timeseries. 
 
-## `/collections/{collectionID}`
+## `/collections/stream_gage`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
@@ -656,7 +656,7 @@ This mockup is intended to provide a minimal example of the Environmental Data R
 </p>
 </details>
 
-## `/collections/{collectionID}/items`
+## `/collections/stream_gage/items`
 
 OGC API Features interface that provides geoJSON, temporal, and parameter metadata for each item. This is ostensibly the catalog of data available from this EDR API as sampling features that already exist / are discoverable. For EDR, this would adhere to the EDRFeatureCollectionGeoJSON JSON Schema ([properties declared here](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/blob/master/candidate-standard/openapi/EDR_OpenAPI.yaml#L2441) include: datetime, parametername, label, and edrqueryendpoint.)
 
@@ -709,11 +709,11 @@ OGC API Features interface that provides geoJSON, temporal, and parameter metada
 </p>
 </details>
 
-## `/collections/{collectionID}/locations`
+## `/collections/stream_gage/locations`
 
 Provides access to timeseries data for monitoring locations. These can be discovered through the `.../items` endpoint.
 
-## `/collections/{collectionID}/locations/{featureID}`
+## `/collections/stream_gage/locations/{featureID}`
 
 Provides access to the timeseries data for a particular monitoring location with EDR query parameters to filter on parameter and time.
 
