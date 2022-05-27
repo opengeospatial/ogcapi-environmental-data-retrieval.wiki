@@ -694,7 +694,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
 
 Example position request:
 
-http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/position?coords=POINT(-105.496 39.740)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON
+`http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/position?coords=POINT(-105.496 39.740)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
