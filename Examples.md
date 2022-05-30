@@ -765,7 +765,7 @@ In the radius query, the server will return a geotiff or CoverageJSON response. 
 
 `https://www.edr.demo/collections/dem/radius?coords=POINT(-105.235 39.753)&within=20&within-units=km&parameter-name=Height&crs=EPSG:4326&f=GeoTiff`
 
-TODO: get a clean image
+![image](https://user-images.githubusercontent.com/1492803/171005253-0b0c3686-d5aa-453e-99f2-ce390bc9f2fd.png)
 
 ## `/collections/dem/area`
 
