@@ -475,16 +475,16 @@ The area query provides access to the collection data in a given polygonal area 
 
 Retrieval of values from a gridded data source at a point, along a transect, or within a polygonal area is common when working with either continuous or categorical data sources. In this example, the EDR `collection` is a digital elevation model which represents land elevation on a rectilinear "raster" grid. Retrieval of elevation from such a data set along a transect, such as a cross section through a river valley is very common. The examples below illustrate common use cases using a demonstration EDR server (examples retrieved on 2020-05-27).  
 
-## `/collections/copernicus_dem`
+## `/collections/dem`
 
-`http://labs.metoffice.gov.uk/edr/collections/copernicus_dem`
+`/collections/copernicus_dem`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
 
 ```json
 {
-  "id": "copernicus_dem",
+  "id": "dem",
   "title": "Global digital elevation data",
   "description": "Copernicus Digital Elevation Model (DEM) was accessed on May 24, 2022 from https://registry.opendata.aws/copernicus-dem.",
   "keywords": [
@@ -499,19 +499,19 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
   ],
   "links": [
     {
-      "href": "http://labs.metoffice.gov.uk/collections",
+      "href": "http://www.edr.demo/collections",
       "hreflang": "en",
       "rel": "self",
       "type": "application/json"
     },
     {
-      "href": "http://labs.metoffice.gov.uk/collections?f=html",
+      "href": "http://www.edr.demo/collections?f=html",
       "hreflang": "en",
       "rel": "alternate",
       "type": "text/html"
     },
     {
-      "href": "http://labs.metoffice.gov.uk/collections?f=xml",
+      "href": "http://www.edr.demo/collections?f=xml",
       "hreflang": "en",
       "rel": "alternate",
       "type": "application/xml"
@@ -545,7 +545,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
   "data_queries": {
     "position": {
       "link": {
-        "href": "http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/position",
+        "href": "http://www.edr.demo/collections/copernicus_dem/position",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -566,7 +566,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "radius": {
       "link": {
-        "href": "http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/radius",
+        "href": "http://www.edr.demo/collections/copernicus_dem/radius",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -593,7 +593,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "area": {
       "link": {
-        "href": "http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/area",
+        "href": "http://www.edr.demo/collections/copernicus_dem/area",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -615,7 +615,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "trajectory": {
       "link": {
-        "href": "http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/trajectory",
+        "href": "http://www.edr.demo/collections/copernicus_dem/trajectory",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -636,7 +636,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "locations": {
       "link": {
-        "href": "http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/locations",
+        "href": "http://www.edr.demo/collections/copernicus_dem/locations",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -671,7 +671,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
         "label": "m",
         "symbol": {
           "value": "m",
-          "type": "http://labs.metoffice.gov.uk/edr/metadata/units/m"
+          "type": "http://www.edr.demo/metadata/units/m"
         }
       },
       "observedProperty": {
@@ -694,7 +694,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
 
 Example position request:
 
-`http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/position?coords=POINT(-105.496 39.740)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
+`http://www.edr.demo/collections/copernicus_dem/position?coords=POINT(-105.496 39.740)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
@@ -763,13 +763,13 @@ Example position request:
 
 In the radius query, the server will return a geotiff or CoverageJSON response. Here we show a screen capture of the geotiff returned.
 
-`https://labs.metoffice.gov.uk/edr/collections/copernicus_dem/radius?coords=POINT(-105.235 39.753)&within=20&within-units=km&parameter-name=Height&crs=EPSG:4326&f=GeoTiff`
+`https://www.edr.demo/collections/copernicus_dem/radius?coords=POINT(-105.235 39.753)&within=20&within-units=km&parameter-name=Height&crs=EPSG:4326&f=GeoTiff`
 
 TODO: get a clean image
 
 ## `/collections/dem/area`
 
-`http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/area?coords=POLYGON((-105.2554 39.7591,-105.2282 39.7591,-105.2282 39.7412,-105.2554 39.7412,-105.2554 39.7591))&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
+`http://www.edr.demo/collections/copernicus_dem/area?coords=POLYGON((-105.2554 39.7591,-105.2282 39.7591,-105.2282 39.7412,-105.2554 39.7412,-105.2554 39.7591))&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
 
 In the area query, the server will return a geotiff or CoverageJSON response. Here we show the CoverageJSON response from the above request.
 
@@ -808,10 +808,6 @@ In the area query, the server will return a geotiff or CoverageJSON response. He
 					"en": "Height above MSL"
 				}
 			},
-			"categoryEncoding": {"#beffaf":0,"#c3eda5":200,"#c8d29c":400,"#cdc293":600,"#d2b28a":800,"#d7a281":1000,"#dc9178":1200,"#cf9687":1400,"#c19b96":1600,"#b3a0a5":1800,"#a5a5b4":2000,"#d2d2ff":2250,"#e8e8ff":2500,"#ffffff":5000			},
-			"preferredPalette": {
-				"colors": ["#beffaf","#c3eda5","#c8d29c","#cdc293","#d2b28a","#d7a281","#dc9178","#cf9687","#c19b96","#b3a0a5","#a5a5b4","#d2d2ff","#e8e8ff","#ffffff"]
-			}
 		}
 	},
 	"ranges": {
@@ -829,7 +825,7 @@ In the area query, the server will return a geotiff or CoverageJSON response. He
 
 ## `/collections/copernicus_dem/trajectory`
 
-`http://labs.metoffice.gov.uk/edr/collections/copernicus_dem/trajectory?coords=LINESTRING(-105.450231 39.723032,-105.379374 39.771603,-105.244079 39.748378,-105.139688 39.808536,-104.950823 39.75049,-104.858795 39.761575)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
+`http://www.edr.demo/collections/copernicus_dem/trajectory?coords=LINESTRING(-105.450231 39.723032,-105.379374 39.771603,-105.244079 39.748378,-105.139688 39.808536,-104.950823 39.75049,-104.858795 39.761575)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
@@ -870,8 +866,6 @@ In the area query, the server will return a geotiff or CoverageJSON response. He
           "en": "Height above MSL"
         }
       },
-      "categoryEncoding": {"#beffaf":0,"#c3eda5":200,"#c8d29c":400,"#cdc293":600,"#d2b28a":800,"#d7a281":1000,"#dc9178":1200,"#cf9687":1400,"#c19b96":1600,"#b3a0a5":1800,"#a5a5b4":2000,"#d2d2ff":2250,"#e8e8ff":2500,"#ffffff":5000      },
-      "preferredPalette": {"colors":["#beffaf","#c3eda5","#c8d29c","#cdc293","#d2b28a","#d7a281","#dc9178","#cf9687","#c19b96","#b3a0a5","#a5a5b4","#d2d2ff","#e8e8ff","#ffffff"]      }
     }
   },
   "ranges": {
