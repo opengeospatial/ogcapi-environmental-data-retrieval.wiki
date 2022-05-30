@@ -477,7 +477,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
 
 ## `/collections/dem`
 
-`/collections/copernicus_dem`
+`/collections/dem`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
@@ -545,7 +545,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
   "data_queries": {
     "position": {
       "link": {
-        "href": "http://www.edr.demo/collections/copernicus_dem/position",
+        "href": "http://www.edr.demo/collections/dem/position",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -566,7 +566,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "radius": {
       "link": {
-        "href": "http://www.edr.demo/collections/copernicus_dem/radius",
+        "href": "http://www.edr.demo/collections/dem/radius",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -593,7 +593,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "area": {
       "link": {
-        "href": "http://www.edr.demo/collections/copernicus_dem/area",
+        "href": "http://www.edr.demo/collections/dem/area",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -615,7 +615,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "trajectory": {
       "link": {
-        "href": "http://www.edr.demo/collections/copernicus_dem/trajectory",
+        "href": "http://www.edr.demo/collections/dem/trajectory",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -636,7 +636,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
     },
     "locations": {
       "link": {
-        "href": "http://www.edr.demo/collections/copernicus_dem/locations",
+        "href": "http://www.edr.demo/collections/dem/locations",
         "hreflang": "en",
         "rel": "data",
         "variables": {
@@ -694,7 +694,7 @@ Retrieval of values from a gridded data source at a point, along a transect, or 
 
 Example position request:
 
-`http://www.edr.demo/collections/copernicus_dem/position?coords=POINT(-105.496 39.740)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
+`http://www.edr.demo/collections/dem/position?coords=POINT(-105.496 39.740)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
@@ -763,13 +763,13 @@ Example position request:
 
 In the radius query, the server will return a geotiff or CoverageJSON response. Here we show a screen capture of the geotiff returned.
 
-`https://www.edr.demo/collections/copernicus_dem/radius?coords=POINT(-105.235 39.753)&within=20&within-units=km&parameter-name=Height&crs=EPSG:4326&f=GeoTiff`
+`https://www.edr.demo/collections/dem/radius?coords=POINT(-105.235 39.753)&within=20&within-units=km&parameter-name=Height&crs=EPSG:4326&f=GeoTiff`
 
 TODO: get a clean image
 
 ## `/collections/dem/area`
 
-`http://www.edr.demo/collections/copernicus_dem/area?coords=POLYGON((-105.2554 39.7591,-105.2282 39.7591,-105.2282 39.7412,-105.2554 39.7412,-105.2554 39.7591))&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
+`http://www.edr.demo/collections/dem/area?coords=POLYGON((-105.2554 39.7591,-105.2282 39.7591,-105.2282 39.7412,-105.2554 39.7412,-105.2554 39.7591))&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
 
 In the area query, the server will return a geotiff or CoverageJSON response. Here we show the CoverageJSON response from the above request.
 
@@ -823,9 +823,9 @@ In the area query, the server will return a geotiff or CoverageJSON response. He
 </p>
 </details>
 
-## `/collections/copernicus_dem/trajectory`
+## `/collections/dem/trajectory`
 
-`http://www.edr.demo/collections/copernicus_dem/trajectory?coords=LINESTRING(-105.450231 39.723032,-105.379374 39.771603,-105.244079 39.748378,-105.139688 39.808536,-104.950823 39.75049,-104.858795 39.761575)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
+`http://www.edr.demo/collections/dem/trajectory?coords=LINESTRING(-105.450231 39.723032,-105.379374 39.771603,-105.244079 39.748378,-105.139688 39.808536,-104.950823 39.75049,-104.858795 39.761575)&parameter-name=Height&crs=EPSG:4326&f=CoverageJSON`
 
 <details><summary>Unroll for JSON Example</summary>
 <p>
