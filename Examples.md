@@ -7,7 +7,7 @@ The following examples provide sample EDR paths, some context for what resource 
 - [Weather reanalysis](#weather-reanalysis)
 - [Digital Elevation Model](#digital-elevation-model)
 - [Hydrologic Monitoring Station Data](#monitoring-station-data)
-- [Upper Air forecast model data](#Upper air forecast model)
+- [Upper Air forecast model data](#Upper-air-forecast-model)
 ***
 
 ## To Be Added
