@@ -2805,7 +2805,7 @@ The example above also provides examples of how it is possible to offer provide 
 | Query parameter      | Value |
 | ----------- | ----------- |
 |coords|POINT(-0.115 51.508)|
-|parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed|
+|parameter-name|air_temperature,relative_humidity,wind_from_direction,wind_speed|
 |datetime|2022-06-17T12:00Z/2022-06-18T09:00Z|
 |crs|EPSG:4326|
 |f|CoverageJSON|
