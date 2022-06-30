@@ -1129,7 +1129,7 @@ Provides access to timeseries data for monitoring locations. These can be discov
 
 Provides access to the timeseries data for a particular monitoring location with EDR query parameters to filter on parameter and time.
 
-#Upper air forecast model
+# Upper air forecast model
 
 In this example, Upper Air forecast model data is made available as an EDR collection. 
 Weather forecast models run on a regular schedule, each model run starts at a new time
