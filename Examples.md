@@ -7,7 +7,7 @@ The following examples provide sample EDR paths, some context for what resource 
 - [Weather reanalysis](#weather-reanalysis)
 - [Digital Elevation Model](#digital-elevation-model)
 - [Hydrologic Monitoring Station Data](#monitoring-station-data)
-
+- [Upper Air forecast model data](#Upper air forecast model)
 ***
 
 ## To Be Added
@@ -1129,7 +1129,7 @@ Provides access to timeseries data for monitoring locations. These can be discov
 
 Provides access to the timeseries data for a particular monitoring location with EDR query parameters to filter on parameter and time.
 
-# Weather forecast model
+#Upper air forecast model
 
 In this example, Upper Air forecast model data is made available as an EDR collection. 
 Weather forecast models run on a regular schedule, each model run starts at a new time
