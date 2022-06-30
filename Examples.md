@@ -1129,6 +1129,2724 @@ Provides access to timeseries data for monitoring locations. These can be discov
 
 Provides access to the timeseries data for a particular monitoring location with EDR query parameters to filter on parameter and time.
 
+# Weather forecast model
+
+In this example, Upper Air forecast model data is made available as an EDR collection. 
+Weather forecast models run on a regular schedule, each model run starts at a new time
+and the output results overlap earlier model runs.  This can be handled in EDR by expressing
+each run as a different `instance` of the EDR collection
+
+Upper Air forecast data has three spatial dimensions (x,y,z) and a time dimension (t)
+
+Data can be accessed as a vertical profile through the atmosphere or reduced to the area of interest or retrieved for a predefined location. In the following examples, the collection id is global-pressure-levels.
+
+## Get the collection metadata
+## `/collections/global-pressure-levels?f=json`
+
+The collection response document includes the following elements:
+
+- links: links to other representations of this document.
+- collections: information about the current collection.
+  - id: the `id` in the `{collectionID}` parameter of the current resource path
+  - title: a title for the collection
+  - description: an extended description of the collection
+  - keywords: useful keywords for cataloging and search indexing 
+  - extent: a bounding extent
+  - data_queries: describes the functionality of the queries supported by the collection
+  - crs: the coordinate reference system(s) supported by all collection queries 
+  - outputformat: the output formats supported by all collection queries
+  - parameters: parameters available from the collection
+  - links: paths available relative to the collection
+
+When an EDR service has a `collection` which has `instances`
+
+ - The collection extent decribes the bounds of all data exposed through the `instances` of the collection
+ - If the publisher includes data queries at collection level (i.e. `position`,`area`,`radius`,`cube`,`trajectory`,`items` or `locations`) the publisher will provide the results from the best instance (the definition of best is at the discretion of the data publisher) for the requested query extent.
+
+In the example response the publisher does not support data queries at `collection` level, so the `data_queries` section only lists support for an `instances` query.
+
+## The `collections` response example below is for a service that requires the user to specify an instance that they want data for:
+
+http://www.edr.demo/collections/global-pressure-levels?f=json
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+    "id": "global-pressure-levels",
+    "title": "Global forecast data at standard pressure levels",
+    "description": "Global Atmospheric Model - parameters measured at standard pressure levels",
+    "keywords": ["height","air temperature","cloud ice",
+        "cloud water","relative humidity","upward air velocity",
+        "wind direction","wind speed","geopotential","description",
+        "licence","restrictions","service-desc","collection","items"],
+    "links": [
+        {
+            "href": "http://www.edr.demo/collections",
+            "hreflang": "en",
+            "rel": "self",
+            "type": "application/json"
+        },
+        {
+            "href": "http://www.edr.demo/collections?f=html",
+            "hreflang": "en",
+            "rel": "alternate",
+            "type": "text/html"
+        },
+        {
+            "href": "http://www.edr.demo/collections?f=xml",
+            "hreflang": "en",
+            "rel": "alternate",
+            "type": "application/xml"
+        },
+        {
+            "href": "https://www.document.loc/pdf/data/global-model-parameters.pdf",
+            "hreflang": "en",
+            "rel": "service-doc",
+            "type": "text/html"
+        },
+        {
+            "href": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "hreflang": "en",
+            "rel": "licence",
+            "type": "text/html"
+        },
+        {
+            "href": "http://www.edr.demo/static/html/model_restrictions.html",
+            "hreflang": "en",
+            "rel": "restrictions",
+            "type": "text/html"
+        },
+        {
+            "href": "http://www.edr.demo/collections/global-pressure-levels/",
+            "hreflang": "en",
+            "rel": "collection",
+            "type": "application/json"
+        },
+        {
+            "href": "http://www.edr.demo/collections/global-pressure-levels/instances",
+            "hreflang": "en",
+            "rel": "collection",
+            "type": "application/json"
+        }
+    ],
+    "extent": {
+        "spatial": {
+            "bbox": [[-180.0,90.0,180.0,-90.0]],
+            "crs": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+        },
+        "temporal": {
+            "interval": [["2022-06-17T00:00Z","2022-06-24T06:00Z"]],
+            "values": ["R54/2022-06-17T00:00Z/PT1H",
+                "R30/2022-06-23T06:00Z/PT3H",
+                "R4/2022-06-23T06:00Z/PT6H"],
+            "trs": "TIMECRS[\"DateTime\",TDATUM[\"Gregorian Calendar\"],CS[temporal,1],AXIS[\"Time (T)\",future],TIMEUNIT[\"day\",86400]]"
+        },
+        "vertical": {
+            "interval": [["1000.0","100000.0"]],
+            "values": ["100000.0","97500.0","95000.0","92500.0","90000.0","85000.0","80000.0","75000.0",
+                "70000.0","65000.0","60000.0","55000.0","50000.0","45000.0","40000.0","37500.0","35000.0",
+                "32500.0","30000.0","27500.0","25000.0","22500.0","20000.0","17500.0","15000.0","12500.0",
+                "10000.0","7000.0","5000.0","4000.0","3000.0","2000.0","1000.0"],
+            "vrs": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15°C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+        }
+    },
+    "data_queries": {
+       "instances": {
+            "link": {
+                "href": "http://www.edr.demo/collections/global-pressure-levels/instances",
+                "hreflang": "en",
+                "rel": "collection",
+                "variables": {
+                    "title": "Instances query",
+                    "query_type": "instances",
+                    "output_formats": [
+                        "json"
+                    ],
+                    "default_output_format": "json",
+                    "crs_details": [
+                        {
+                            "crs": "SRC_Global",
+                            "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "crs": [
+        "SRC_Global"
+    ],
+    "output_formats": [
+        "NetCDF"
+    ],
+    "parameter_names": {
+        "air_temperature": {
+            "type": "Parameter",
+            "description": {
+                "en": "Air temperature at pressure level"
+            },
+            "unit": {
+                "label": {
+                    "en": "Kelvin"
+                },
+                "symbol": {
+                    "value": "K",
+                    "type": "http://www.edr.demo/metadata/units/K"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+                "label": {
+                    "en": "Temperature"
+                }
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "relative_humidity": {
+            "type": "Parameter",
+            "description": {
+                "en": "Relative Humidity in atmosphere at pressure level"
+            },
+            "unit": {
+                "label": {
+                    "en": "%"
+                },
+                "symbol": {
+                    "value": "%",
+                    "type": "http://codes.wmo.int/common/unit/percent"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+                "label": {
+                    "en": "Relative humidity"
+                }
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "wind_from_direction": {
+            "type": "Parameter",
+            "description": {
+                "en": "Wind from direction at pressure level"
+            },
+            "unit": {
+                "label": {
+                    "en": "degree true"
+                },
+                "symbol": {
+                    "value": "deg",
+                    "type": "http://www.edr.demo/metadata/units/deg"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+                "label": {
+                    "en": "Wind direction (from which blowing)"
+                }
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "wind_speed": {
+            "type": "Parameter",
+            "description": {
+                "en": "Wind speed at pressure level"
+            },
+            "unit": {
+                "label": {
+                    "en": "m/s"
+                },
+                "symbol": {
+                    "value": "m/s",
+                    "type": "http://codes.wmo.int/common/unit/m/s"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+                "label": {
+                    "en": "Wind speed"
+                }
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "upward_air_velocity": {
+            "type": "Parameter",
+            "description": "Upward air velocity at pressure level",
+            "unit": {
+                "label": "m/s",
+                "symbol": {
+                    "value": "m/s",
+                    "type": "http://codes.wmo.int/common/unit/m/s"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-9",
+                "label": "Vertical velocity"
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "cloud_ice_mixing_ratio": {
+            "type": "Parameter",
+            "description": "Cloud ice mixing-ratio at pressure level",
+            "unit": {
+                "label": "kg per kg",
+                "symbol": {
+                    "value": "kg/kg",
+                    "type": "http://codes.wmo.int/common/unit/kg_kg-1"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-82",
+                "label": "Cloud ice mixing-ratio"
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "cloud_liquid_water_mixing_ratio": {
+            "type": "Parameter",
+            "description": "Cloud liquid water mixing-ratio at pressure level",
+            "unit": {
+                "label": "kg per kg",
+                "symbol": {
+                    "value": "kg/kg",
+                    "type": "http://codes.wmo.int/common/unit/kg_kg-1"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-23",
+                "label": "Ice water mixing ratio"
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "cloud_volume_fraction_in_atmosphere_layer": {
+            "type": "Parameter",
+            "description": "Cloud volume fraction in atmosphere at pressure level",
+            "unit": {
+                "label": "1",
+                "symbol": {
+                    "value": "1",
+                    "type": "http://codes.wmo.int/common/unit/1"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-6-32",
+                "label": "Fraction of cloud cover"
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "geopotential_height": {
+            "type": "Parameter",
+            "description": "Geopotential height of pressure levels",
+            "unit": {
+                "label": "m",
+                "symbol": {
+                    "value": "m",
+                    "type": "http://codes.wmo.int/common/unit/m"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-3-5",
+                "label": "Geopotential height"
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        },
+        "height": {
+            "type": "Parameter",
+            "description": "Height above ground level (the surface) of pressure levels",
+            "unit": {
+                "label": "m",
+                "symbol": {
+                    "value": "m",
+                    "type": "http://codes.wmo.int/common/unit/m"
+                }
+            },
+            "observedProperty": {
+                "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-3-6",
+                "label": "Geometric height"
+            },
+            "measurementType": {
+                "method": "instantaneous",
+                "period": "PT0M"
+            }
+        }
+    }
+}
+```
+</p>
+</details>
+
+
+## The response below is for the `instances query` 
+## `/collections/global-pressure-levels/instances`
+
+http://www.edr.demo/collections/global-pressure-levels/instances?f=json
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+    "links": [
+        {
+            "href": "http://www.edr.demo/collections/global-pressure-levels/instances/",
+            "hreflang": "en",
+            "rel": "self",
+            "type": "application/json"
+        },
+        {
+            "href": "http://www.edr.demo/collections/global-pressure-levels/instances/?f=html",
+            "hreflang": "en",
+            "rel": "alternate",
+            "type": "text/html"
+        },
+        {
+            "href": "http://www.edr.demo/collections/global-pressure-levels/instances/?f=xml",
+            "hreflang": "en",
+            "rel": "alternate",
+            "type": "application/xml"
+        }
+    ],
+    "instances": [
+        {
+            "id": "2022061704",
+            "title": "Global data at standard pressure levels",
+            "description": "Global Atmospheric Model - parameters measured at standard pressure levels",
+            "keywords": ["height","air temperature","cloud ice",
+                "cloud water","relative humidity","upward air velocity",
+                "wind direction","wind speed","geopotential","description",
+                "licence","restrictions","service-desc","collection","items"],
+            "links": [
+                {
+                    "href": "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/data/global-model-aws-parameters-nov-2019.pdf",
+                    "hreflang": "en",
+                    "rel": "service-doc",
+                    "type": "text/html"
+                },
+                {
+                    "href": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+                    "hreflang": "en",
+                    "rel": "licence",
+                    "type": "text/html"
+                },
+                {
+                    "href": "http://www.edr.demo/static/html/model_restrictions.html",
+                    "hreflang": "en",
+                    "rel": "restrictions",
+                    "type": "text/html"
+                },
+                {
+                    "href": "http://www.edr.demo/collections/global-pressure-levels/",
+                    "hreflang": "en",
+                    "rel": "collection",
+                    "type": "application/json"
+                },
+                {
+                    "href": "http://www.edr.demo/collections/global-pressure-levels/instances",
+                    "hreflang": "en",
+                    "rel": "collection",
+                    "type": "application/json"
+                }
+            ],
+            "extent": {
+                "spatial": {
+                    "bbox": [[-180.0,90.0,180.0,-90.0]],
+                    "crs": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                },
+                "temporal": {
+                    "interval": [["2022-06-16T00:00Z","2022-06-23T06:00Z"]],
+                    "values": ["R54/2022-06-16T00:00Z/PT1H",
+                        "R30/2022-06-22T06:00Z/PT3H","R4/2022-06-22T06:00Z/PT6H"],
+                    "trs": "TIMECRS[\"DateTime\",TDATUM[\"Gregorian Calendar\"],CS[temporal,1],AXIS[\"Time (T)\",future],TIMEUNIT[\"day\",86400]]"
+                },
+                "vertical": {
+                    "interval": [["1000.0","100000.0"]],
+                    "values": ["100000.0","97500.0","95000.0","92500.0","90000.0","85000.0","80000.0","75000.0",
+                    "70000.0","65000.0","60000.0","55000.0","50000.0","45000.0","40000.0","37500.0","35000.0",
+                    "32500.0","30000.0","27500.0","25000.0","22500.0","20000.0","17500.0","15000.0","12500.0",
+                    "10000.0","7000.0","5000.0","4000.0","3000.0","2000.0","1000.0"],
+                    "vrs": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15°C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+                }
+            },
+            "data_queries": {
+                "position": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061704/position",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Position query",
+                            "query_type": "position",
+                            "output_formats": ["CoverageJSON",
+                                "GeoJSON","CSV"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "radius": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061704/radius",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Radius query",
+                            "query_type": "radius",
+                            "output_formats": ["CoverageJSON","NetCDF"],
+                            "default_output_format": "CoverageJSON",
+                            "within_units": ["km","miles"],
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "area": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061704/area",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "area query",
+                            "query_type": "area",
+                            "output_formats": ["CoverageJSON","NetCDF"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "cube": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061704/cube",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Cube query",
+                            "query_type": "cube",
+                            "output_formats": ["CoverageJSON",
+                                "NetCDF","GRIB2"],
+                            "default_output_format": "NetCDF",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "trajectory": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061704/trajectory",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Trajectory query",
+                            "query_type": "trajectory",
+                            "output_formats": ["CoverageJSON","NetCDF"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "items": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061704/items",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Items query",
+                            "query_type": "items",
+                            "output_formats": ["NetCDF"],
+                            "default_output_format": "NetCDF",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "locations": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061704/locations",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Locations query",
+                            "query_type": "locations",
+                            "output_formats": ["CoverageJSON"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "crs": ["SRC_Global"],
+            "output_formats": ["NetCDF"],
+            "parameter_names": {
+                "air_temperature": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Air temperature at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "Kelvin"
+                        },
+                        "symbol": {
+                            "value": "K",
+                            "type": "http://www.edr.demo/metadata/units/K"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+                        "label": {
+                            "en": "Temperature"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "relative_humidity": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Relative Humidity in atmosphere at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "%"
+                        },
+                        "symbol": {
+                            "value": "%",
+                            "type": "http://codes.wmo.int/common/unit/percent"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+                        "label": {
+                            "en": "Relative humidity"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "wind_from_direction": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Wind from direction at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "degree true"
+                        },
+                        "symbol": {
+                            "value": "deg",
+                            "type": "http://www.edr.demo/metadata/units/deg"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+                        "label": {
+                            "en": "Wind direction (from which blowing)"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "wind_speed": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Wind speed at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "m/s"
+                        },
+                        "symbol": {
+                            "value": "m/s",
+                            "type": "http://codes.wmo.int/common/unit/m/s"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+                        "label": {
+                            "en": "Wind speed"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "upward_air_velocity": {
+                    "type": "Parameter",
+                    "description": "Upward air velocity at pressure level",
+                    "unit": {
+                        "label": "m/s",
+                        "symbol": {
+                            "value": "m/s",
+                            "type": "http://codes.wmo.int/common/unit/m/s"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-9",
+                        "label": "Vertical velocity"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "cloud_ice_mixing_ratio": {
+                    "type": "Parameter",
+                    "description": "Cloud ice mixing-ratio at pressure level",
+                    "unit": {
+                        "label": "kg per kg",
+                        "symbol": {
+                            "value": "kg/kg",
+                            "type": "http://codes.wmo.int/common/unit/kg_kg-1"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-82",
+                        "label": "Cloud ice mixing-ratio"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "cloud_liquid_water_mixing_ratio": {
+                    "type": "Parameter",
+                    "description": "Cloud liquid water mixing-ratio at pressure level",
+                    "unit": {
+                        "label": "kg per kg",
+                        "symbol": {
+                            "value": "kg/kg",
+                            "type": "http://codes.wmo.int/common/unit/kg_kg-1"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-23",
+                        "label": "Ice water mixing ratio"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "cloud_volume_fraction_in_atmosphere_layer": {
+                    "type": "Parameter",
+                    "description": "Cloud volume fraction in atmosphere at pressure level",
+                    "unit": {
+                        "label": "1",
+                        "symbol": {
+                            "value": "1",
+                            "type": "http://codes.wmo.int/common/unit/1"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-6-32",
+                        "label": "Fraction of cloud cover"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "geopotential_height": {
+                    "type": "Parameter",
+                    "description": "Geopotential height of pressure levels",
+                    "unit": {
+                        "label": "m",
+                        "symbol": {
+                            "value": "m",
+                            "type": "http://codes.wmo.int/common/unit/m"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-3-5",
+                        "label": "Geopotential height"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "height": {
+                    "type": "Parameter",
+                    "description": "Height above ground level (the surface) of pressure levels",
+                    "unit": {
+                        "label": "m",
+                        "symbol": {
+                            "value": "m",
+                            "type": "http://codes.wmo.int/common/unit/m"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-3-6",
+                        "label": "Geometric height"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                }
+            }
+        },
+        {
+            "id": "2022061804",
+            "title": "Global data at standard pressure levels",
+            "description": "Global Atmospheric Model - parameters measured at standard pressure levels",
+            "keywords": ["height","air temperature","cloud ice",
+                "cloud water","relative humidity","upward air velocity",
+                "wind direction","wind speed","geopotential","description",
+                "licence","restrictions","service-desc","collection","items"],
+            "links": [
+                {
+                    "href": "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/data/global-model-aws-parameters-nov-2019.pdf",
+                    "hreflang": "en",
+                    "rel": "service-doc",
+                    "type": "text/html"
+                },
+                {
+                    "href": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+                    "hreflang": "en",
+                    "rel": "licence",
+                    "type": "text/html"
+                },
+                {
+                    "href": "http://www.edr.demo/static/html/model_restrictions.html",
+                    "hreflang": "en",
+                    "rel": "restrictions",
+                    "type": "text/html"
+                },
+                {
+                    "href": "http://www.edr.demo/collections/global-pressure-levels/",
+                    "hreflang": "en",
+                    "rel": "collection",
+                    "type": "application/json"
+                },
+                {
+                    "href": "http://www.edr.demo/collections/global-pressure-levels/instances",
+                    "hreflang": "en",
+                    "rel": "collection",
+                    "type": "application/json"
+                }
+            ],
+            "extent": {
+                "spatial": {
+                    "bbox": [[-180.0,90.0,180.0,-90.0]],
+                    "crs": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                },
+                "temporal": {
+                    "interval": [["2022-06-17T00:00Z","2022-06-24T06:00Z"]],
+                    "values": ["R54/2022-06-17T00:00Z/PT1H",
+                        "R30/2022-06-23T06:00Z/PT3H","R4/2022-06-23T06:00Z/PT6H"],
+                    "trs": "TIMECRS[\"DateTime\",TDATUM[\"Gregorian Calendar\"],CS[temporal,1],AXIS[\"Time (T)\",future],TIMEUNIT[\"day\",86400]]"
+                },
+                "vertical": {
+                    "interval": [["1000.0","100000.0"]],
+                    "values": ["100000.0","97500.0","95000.0","92500.0","90000.0","85000.0","80000.0","75000.0",
+                    "70000.0","65000.0","60000.0","55000.0","50000.0","45000.0","40000.0","37500.0","35000.0",
+                    "32500.0","30000.0","27500.0","25000.0","22500.0","20000.0","17500.0","15000.0","12500.0",
+                    "10000.0","7000.0","5000.0","4000.0","3000.0","2000.0","1000.0"],                    "vrs": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15°C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+                }
+            },
+            "data_queries": {
+                "position": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061804/position",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Position query",
+                            "query_type": "position",
+                            "output_formats": ["CoverageJSON",
+                                "GeoJSON","CSV"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "radius": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061804/radius",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Radius query",
+                            "query_type": "radius",
+                            "output_formats": ["CoverageJSON","NetCDF"],
+                            "default_output_format": "CoverageJSON",
+                            "within_units": ["km","miles"],
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "area": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061804/area",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "area query",
+                            "query_type": "area",
+                            "output_formats": ["CoverageJSON","NetCDF"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "cube": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061804/cube",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Cube query",
+                            "query_type": "cube",
+                            "output_formats": ["CoverageJSON",
+                                "NetCDF","GRIB2"],
+                            "default_output_format": "NetCDF",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "trajectory": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061804/trajectory",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Trajectory query",
+                            "query_type": "trajectory",
+                            "output_formats": ["CoverageJSON","NetCDF"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                },
+                                {
+                                    "crs": "EPSG:4326",
+                                    "wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "items": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061804/items",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Items query",
+                            "query_type": "items",
+                            "output_formats": ["NetCDF"],
+                            "default_output_format": "NetCDF",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "locations": {
+                    "link": {
+                        "href": "http://www.edr.demo/collections/global-pressure-levels/instances/2022061804/locations",
+                        "hreflang": "en",
+                        "rel": "data",
+                        "variables": {
+                            "title": "Locations query",
+                            "query_type": "locations",
+                            "output_formats": ["CoverageJSON"],
+                            "default_output_format": "CoverageJSON",
+                            "crs_details": [
+                                {
+                                    "crs": "SRC_Global",
+                                    "wkt": "GEOGCS[\"unknown\",DATUM[\"unnamed\",ELLIPSOID[\"Sphere\",6371229,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],CS[ellipsoidal,2],AXIS[\"latitude\",north,ORDER[1],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]],AXIS[\"longitude\",east,ORDER[2],ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]]"
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "crs": [
+                "SRC_Global"
+            ],
+            "output_formats": [
+                "NetCDF"
+            ],
+            "parameter_names": {
+                "air_temperature": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Air temperature at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "Kelvin"
+                        },
+                        "symbol": {
+                            "value": "K",
+                            "type": "http://www.edr.demo/metadata/units/K"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+                        "label": {
+                            "en": "Temperature"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                    
+                },
+                "relative_humidity": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Relative Humidity in atmosphere at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "%"
+                        },
+                        "symbol": {
+                            "value": "%",
+                            "type": "http://codes.wmo.int/common/unit/percent"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+                        "label": {
+                            "en": "Relative humidity"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "wind_from_direction": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Wind from direction at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "degree true"
+                        },
+                        "symbol": {
+                            "value": "deg",
+                            "type": "http://www.edr.demo/metadata/units/deg"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+                        "label": {
+                            "en": "Wind direction (from which blowing)"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "wind_speed": {
+                    "type": "Parameter",
+                    "description": {
+                        "en": "Wind speed at pressure level"
+                    },
+                    "unit": {
+                        "label": {
+                            "en": "m/s"
+                        },
+                        "symbol": {
+                            "value": "m/s",
+                            "type": "http://codes.wmo.int/common/unit/m/s"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+                        "label": {
+                            "en": "Wind speed"
+                        }
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "upward_air_velocity": {
+                    "type": "Parameter",
+                    "description": "Upward air velocity at pressure level",
+                    "unit": {
+                        "label": "m/s",
+                        "symbol": {
+                            "value": "m/s",
+                            "type": "http://codes.wmo.int/common/unit/m/s"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-9",
+                        "label": "Vertical velocity"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "cloud_ice_mixing_ratio": {
+                    "type": "Parameter",
+                    "description": "Cloud ice mixing-ratio at pressure level",
+                    "unit": {
+                        "label": "kg per kg",
+                        "symbol": {
+                            "value": "kg/kg",
+                            "type": "http://codes.wmo.int/common/unit/kg_kg-1"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-82",
+                        "label": "Cloud ice mixing-ratio"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "cloud_liquid_water_mixing_ratio": {
+                    "type": "Parameter",
+                    "description": "Cloud liquid water mixing-ratio at pressure level",
+                    "unit": {
+                        "label": "kg per kg",
+                        "symbol": {
+                            "value": "kg/kg",
+                            "type": "http://codes.wmo.int/common/unit/kg_kg-1"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-23",
+                        "label": "Ice water mixing ratio"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "cloud_volume_fraction_in_atmosphere_layer": {
+                    "type": "Parameter",
+                    "description": "Cloud volume fraction in atmosphere at pressure level",
+                    "unit": {
+                        "label": "1",
+                        "symbol": {
+                            "value": "1",
+                            "type": "http://codes.wmo.int/common/unit/1"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-6-32",
+                        "label": "Fraction of cloud cover"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "geopotential_height": {
+                    "type": "Parameter",
+                    "description": "Geopotential height of pressure levels",
+                    "unit": {
+                        "label": "m",
+                        "symbol": {
+                            "value": "m",
+                            "type": "http://codes.wmo.int/common/unit/m"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-3-5",
+                        "label": "Geopotential height"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                },
+                "height": {
+                    "type": "Parameter",
+                    "description": "Height above ground level (the surface) of pressure levels",
+                    "unit": {
+                        "label": "m",
+                        "symbol": {
+                            "value": "m",
+                            "type": "http://codes.wmo.int/common/unit/m"
+                        }
+                    },
+                    "observedProperty": {
+                        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-3-6",
+                        "label": "Geometric height"
+                    },
+                    "measurementType": {
+                        "method": "instantaneous",
+                        "period": "PT0M"
+                    }
+                }
+            }
+        }
+    ]
+}
+
+```
+
+</p>
+</details>
+
+The schema of an `instance` is identical to that of a `collection`, this allows a service endpoint to describe occasions when parameter availability or query capability varies between `instances` of a collection.
+
+The example above also provides examples of how it is possible to offer provide support for coordinate reference systems and output formats can vary by query type.
+
+## Extract data for a single data point from the 2022061704 instance
+## /collections/moglobal-pressure-levels/instances/2022061704/position
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position?coords=POINT(-0.115 51.508)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&datetime=2022-06-17T09:00Z&crs=EPSG:4326&f=CoverageJSON&z=100000.0`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|POINT(-0.115 51.508)|
+|parameter-name|air_temperature,relative_humidity,wind_from_direction,wind_speed|
+|datetime|2022-06-17T09:00Z|
+|crs|EPSG:4326|
+|f|CoverageJSON&z=100000.0|
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+    "type": "Coverage",
+    "domain": {
+      "type": "Domain",
+      "domainType": "PointSeries",
+      "axes": {
+        "x": {"values": [-0.0703125]},
+        "y": {"values": [51.515625]},
+        "z": {"values": [100000.0]},
+        "t": {"values": ["2022-06-17T09:00Z"]}
+      },
+      "referencing": [
+        {"coordinates": ["x","y"],
+          "system": {
+            "type": "GeographicCRS",
+            "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+          }
+        },
+        {
+          "coordinates": ["t"],
+          "system": {
+            "type": "TemporalCRS",
+            "calendar": "Gregorian"
+          }
+        },
+        {
+          "coordinates": ["z"],
+          "system": {
+            "type": "ParametricCRS",
+            "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+          }
+        }
+      ]
+    },
+    "parameters": {
+      "air_temperature": {
+        "type": "Parameter",
+        "description": {
+          "en": "Air temperature at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "Kelvin"
+          },
+          "symbol": {
+            "value": "K",
+            "type": "http://codes.wmo.int/common/unit/K"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+          "label": {
+            "en": "Temperature"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      },
+      "relative_humidity": {
+        "type": "Parameter",
+        "description": {
+          "en": "Relative Humidity in atmosphere at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "%"
+          },
+          "symbol": {
+            "value": "%",
+            "type": "http://codes.wmo.int/common/unit/percent"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+          "label": {
+            "en": "Relative humidity"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      },
+      "wind_from_direction": {
+        "type": "Parameter",
+        "description": {
+          "en": "Wind from direction at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "degree true"
+          },
+          "symbol": {
+            "value": "deg",
+            "type": "http://codes.wmo.int/common/unit/degree_true"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+          "label": {
+            "en": "Wind direction (from which blowing)"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      },
+      "wind_speed": {
+        "type": "Parameter",
+        "description": {
+          "en": "Wind speed at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "m/s"
+          },
+          "symbol": {
+            "value": "m/s",
+            "type": "http://codes.wmo.int/common/unit/m_s-1"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+          "label": {
+            "en": "Wind speed"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      }
+    },
+    "ranges": {
+      "air_temperature": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [1],
+        "values": [295.25]
+      },
+      "relative_humidity": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [1],
+        "values": [0.427734375]
+      },
+      "wind_from_direction": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [1],
+        "values": [202.625]
+      },
+      "wind_speed": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [1],
+        "values": [5.25]
+      }
+    }
+  }
+
+```
+
+## Extract data for a single data point at specified time intervals from the 2022061704 instance
+## /collections/moglobal-pressure-levels/instances/2022061704/position
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position?coords=POINT(-0.115 51.508)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&datetime=2022-06-17T09:00Z,2022-06-17T12:00Z,2022-06-17T18:00Z&crs=EPSG:4326&f=CoverageJSON&z=100000.0`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|POINT(-0.115 51.508)|
+|parameter-name|air_temperature,relative_humidity,wind_from_direction,wind_speed|
+|datetime|2022-06-17T09:00Z,2022-06-17T12:00Z,2022-06-17T18:00Z|
+|crs|EPSG:4326|f=CoverageJSON|
+|z|100000.0|
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+    "type": "Coverage",
+    "domain": {
+      "type": "Domain",
+      "domainType": "PointSeries",
+      "axes": {
+        "x": {"values": [-0.0703125]},
+        "y": {"values": [51.515625]},
+        "z": {"values": [100000.0]},
+        "t": {"values": ["2022-06-17T09:00Z","2022-06-17T12:00Z","2022-06-17T18:00Z"]}
+      },
+      "referencing": [
+        {
+          "coordinates": ["x","y"],
+          "system": {
+            "type": "GeographicCRS",
+            "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+          }
+        },
+        {
+          "coordinates": ["t"],
+          "system": {
+            "type": "TemporalCRS",
+            "calendar": "Gregorian"
+          }
+        },
+        {
+          "coordinates": ["z"],
+          "system": {
+            "type": "ParametricCRS",
+            "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+          }
+        }
+      ]
+    },
+    "parameters": {
+        "air_temperature": {
+          "type": "Parameter",
+          "description": {
+            "en": "Air temperature at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "Kelvin"
+            },
+            "symbol": {
+              "value": "K",
+              "type": "http://codes.wmo.int/common/unit/K"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+            "label": {
+              "en": "Temperature"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "relative_humidity": {
+          "type": "Parameter",
+          "description": {
+            "en": "Relative Humidity in atmosphere at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "%"
+            },
+            "symbol": {
+              "value": "%",
+              "type": "http://codes.wmo.int/common/unit/percent"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+            "label": {
+              "en": "Relative humidity"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_from_direction": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind from direction at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "degree true"
+            },
+            "symbol": {
+              "value": "deg",
+              "type": "http://codes.wmo.int/common/unit/degree_true"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+            "label": {
+              "en": "Wind direction (from which blowing)"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_speed": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind speed at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "m/s"
+            },
+            "symbol": {
+              "value": "m/s",
+              "type": "http://codes.wmo.int/common/unit/m_s-1"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+            "label": {
+              "en": "Wind speed"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        }
+      },    "ranges": {
+      "air_temperature": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [3],
+        "values": [295.25,299.625,301.375]
+      },
+      "relative_humidity": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [3],
+        "values": [0.427734375,0.3798828125,0.3408203125]
+      },
+      "wind_from_direction": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [3],
+        "values": [202.625,214.3125,227.25]
+      },
+      "wind_speed": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [3],
+        "values": [5.25,9.4375,10.25]
+      }
+    }
+  }
+```
+
+## Extract data for a timeSeries (a series of data points at the same spatial location with monotonically increasing times) from the 2022061704 instance
+## /collections/moglobal-pressure-levels/instances/2022061704/position
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position?coords=POINT(-0.115 51.508)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&datetime=2022-06-17T12:00Z/2022-06-18T09:00Z&crs=EPSG:4326&f=CoverageJSON&z=100000.0`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|POINT(-0.115 51.508)|
+|parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed|
+|datetime|2022-06-17T12:00Z/2022-06-18T09:00Z|
+|crs|EPSG:4326|
+|f|CoverageJSON|
+|z|100000.0|
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+    "type": "Coverage",
+    "domain": {
+      "type": "Domain",
+      "domainType": "PointSeries",
+      "axes": {
+        "x": {"values": [-0.0703125]},
+        "y": {"values": [51.515625]},
+        "z": {"values": [100000.0]
+        },
+        "t": {"values": ["2022-06-17T12:00Z",
+            "2022-06-17T13:00Z","2022-06-17T14:00Z",
+            "2022-06-17T15:00Z","2022-06-17T16:00Z",
+            "2022-06-17T17:00Z","2022-06-17T18:00Z",
+            "2022-06-17T19:00Z","2022-06-17T20:00Z",
+            "2022-06-17T21:00Z","2022-06-17T22:00Z",
+            "2022-06-17T23:00Z","2022-06-18T00:00Z",
+            "2022-06-18T01:00Z","2022-06-18T02:00Z",
+            "2022-06-18T03:00Z","2022-06-18T04:00Z",
+            "2022-06-18T05:00Z","2022-06-18T06:00Z",
+            "2022-06-18T09:00Z"]
+        }
+      },
+      "referencing": [
+        {
+          "coordinates": ["x","y"],
+          "system": {
+            "type": "GeographicCRS",
+            "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+          }
+        },
+        {
+          "coordinates": ["t"],
+          "system": {
+            "type": "TemporalCRS",
+            "calendar": "Gregorian"
+          }
+        },
+        {
+          "coordinates": ["z"],
+          "system": {
+            "type": "ParametricCRS",
+            "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+          }
+        }
+      ]
+    },
+    "parameters": {
+        "air_temperature": {
+          "type": "Parameter",
+          "description": {
+            "en": "Air temperature at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "Kelvin"
+            },
+            "symbol": {
+              "value": "K",
+              "type": "http://codes.wmo.int/common/unit/K"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+            "label": {
+              "en": "Temperature"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "relative_humidity": {
+          "type": "Parameter",
+          "description": {
+            "en": "Relative Humidity in atmosphere at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "%"
+            },
+            "symbol": {
+              "value": "%",
+              "type": "http://codes.wmo.int/common/unit/percent"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+            "label": {
+              "en": "Relative humidity"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_from_direction": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind from direction at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "degree true"
+            },
+            "symbol": {
+              "value": "deg",
+              "type": "http://codes.wmo.int/common/unit/degree_true"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+            "label": {
+              "en": "Wind direction (from which blowing)"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_speed": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind speed at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "m/s"
+            },
+            "symbol": {
+              "value": "m/s",
+              "type": "http://codes.wmo.int/common/unit/m_s-1"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+            "label": {
+              "en": "Wind speed"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        }
+      }, 
+    "ranges": {
+      "air_temperature": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [20],
+        "values": [299.625,300.5,
+          300.75,300.875,301.5,
+          301.625,301.375,300.875,
+          300.25,299.125,298.0,
+          297.0,296.25,295.375,
+          294.625,293.625,292.5,
+          291.25,290.375,290.625]
+      },
+      "relative_humidity": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [20],
+        "values": [0.3798828125,
+          0.35546875,0.3515625,
+          0.34765625,0.3310546875,
+          0.3349609375,0.3408203125,
+          0.353515625,0.357421875,
+          0.3837890625,0.4228515625,
+          0.50390625,0.5771484375,
+          0.619140625,0.6533203125,
+          0.6875,0.7060546875,
+          0.7314453125,0.794921875,
+          0.7587890625]
+      },
+      "wind_from_direction": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [20],
+        "values": [214.3125,
+          217.5625,218.75,
+          224.125,225.625,
+          225.125,227.25,
+          231.375,229.5,
+          228.4375,241.3125,
+          256.125,268.625,
+          291.9375,308.3125,
+          337.875,3.6875,
+          15.0625,20.1875,
+          19.4375]
+      },
+      "wind_speed": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t"],
+        "shape": [20],
+        "values": [9.4375,10.9375,
+          11.3125,10.5,10.4375,
+          10.5625,10.25,8.9375,
+          7.875,7.3125,7.25,
+          6.25,5.1875,4.5,
+          4.1875,4.5,5.8125,
+          6.25,6.4375,6.375]
+      }
+    }
+  }
+```
+
+## Extract data for a trajectory ( a series of data points along a path through space with monotonically increasing times) from the 2022061704 instance
+## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/trajectory
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/trajectory?coords=LINESTRINGZM(-0.176 51.621 100000.0 1655769600,2.197 48.926 100000.0 1655776800,13.359 52.646 100000.0 1655780400,10.811 60.022 100000.0 1655784000,25.313 60.241 100000.0 1655787600)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&crs=EPSG:4326&f=CoverageJSON`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|LINESTRINGZM(-0.176 51.621 100000.0 1655769600,2.197 48.926 100000.0 1655776800,13.359 52.646 100000.0 1655780400,10.811 60.022 100000.0 1655784000,25.313 60.241 100000.0 1655787600)|
+|parameter-name|air_temperature,relative_humidity,wind_from_direction,wind_speed|
+|crs|EPSG:4326|
+|f|CoverageJSON|
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+    "type": "Coverage",
+    "domain": {
+      "type": "Domain",
+      "domainType": "Trajectory",
+      "axes": {
+        "composite": {
+          "dataType": "tuple",
+          "coordinates": ["t","x","y","z"],
+          "values": [["2022-06-21T00:00Z",-0.2109375,51.609375,100000.0],
+            ["2022-06-21T02:00Z",2.1796875,48.890625,100000.0],
+            ["2022-06-21T03:00Z",13.2890625,52.640625,100000.0],
+            ["2022-06-21T04:00Z",10.7578125,60.046875,100000.0],
+            ["2022-06-21T05:00Z",25.3828125,60.234375,100000.0]]
+        }
+      },
+      "referencing": [
+        {
+          "coordinates": ["x","y"],
+          "system": {
+            "type": "GeographicCRS",
+            "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+          }
+        },
+        {
+          "coordinates": ["t"],
+          "system": {
+            "type": "TemporalCRS",
+            "calendar": "Gregorian"
+          }
+        },
+        {
+          "coordinates": ["z"],
+          "system": {
+            "type": "ParametricCRS",
+            "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+          }
+        }
+      ]
+    },
+    "parameters": {
+        "air_temperature": {
+          "type": "Parameter",
+          "description": {
+            "en": "Air temperature at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "Kelvin"
+            },
+            "symbol": {
+              "value": "K",
+              "type": "http://codes.wmo.int/common/unit/K"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+            "label": {
+              "en": "Temperature"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "relative_humidity": {
+          "type": "Parameter",
+          "description": {
+            "en": "Relative Humidity in atmosphere at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "%"
+            },
+            "symbol": {
+              "value": "%",
+              "type": "http://codes.wmo.int/common/unit/percent"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+            "label": {
+              "en": "Relative humidity"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_from_direction": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind from direction at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "degree true"
+            },
+            "symbol": {
+              "value": "deg",
+              "type": "http://codes.wmo.int/common/unit/degree_true"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+            "label": {
+              "en": "Wind direction (from which blowing)"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_speed": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind speed at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "m/s"
+            },
+            "symbol": {
+              "value": "m/s",
+              "type": "http://codes.wmo.int/common/unit/m_s-1"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+            "label": {
+              "en": "Wind speed"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        }
+    },
+    "ranges": {
+      "air_temperature": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["composite"],
+        "shape": [5],
+        "values": [287.625,289.5,284.0,288.375,286.125]
+      },
+      "relative_humidity": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["composite"],
+        "shape": [5],
+        "values": [0.71875,0.6787109375,0.8984375,0.8115234375,0.83984375]
+      },
+      "wind_from_direction": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["composite"],
+        "shape": [5],
+        "values": [118.0625,68.8125,276.625,214.6875,160.0]
+      },
+      "wind_speed": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["composite"],
+        "shape": [5],
+        "values": [3.75,3.3125,6.8125,1.0,0.75]
+      }
+    }
+  }
+```
+
+## Extract data for a profile (an ordered set of data points along a vertical line at a fixed horizontal position and fixed time) for specified height intervals from the 2022061704 instance
+## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/position?coords=POINT(-75.718 45.492)&parameter-name=air_temperature,wind_from_direction,wind_speed&datetime=2022-06-22T10:00Z&crs=EPSG:4326&f=CoverageJSON&z=100000.0,97500.0,95000.0,92500.0,90000.0,85000.0,75000.0,65000.0,55000.0,45000.0,37500.0,35000.0,32500.0`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|POINT(-75.718 45.492)|
+|parameter-name|air_temperature,wind_from_direction,wind_speed|
+|datetime|2022-06-22T10:00Z|
+|crs|EPSG:4326|
+|f|CoverageJSON|
+|z|100000.0,97500.0,95000.0,92500.0,90000.0,85000.0,75000.0,65000.0,55000.0,45000.0,37500.0,35000.0,32500.0|
+
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+
+{
+    "type": "Coverage",
+    "domain": {
+      "type": "Domain",
+      "domainType": "VerticalProfile",
+      "axes": {
+        "x": {"values": [-75.7265625]},
+        "y": {"values": [45.515625]},
+        "z": {
+          "values": [32500.0,35000.0,
+            37500.0,45000.0,55000.0,
+            65000.0,75000.0,85000.0,
+            90000.0,92500.0,95000.0,
+            97500.0,100000.0]
+        },
+        "t": {"values": ["2022-06-22T10:00Z"]}
+      },
+      "referencing": [
+        {
+          "coordinates": ["x","y"],
+          "system": {
+            "type": "GeographicCRS",
+            "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+          }
+        },
+        {
+          "coordinates": ["t"],
+          "system": {
+            "type": "TemporalCRS",
+            "calendar": "Gregorian"
+          }
+        },
+        {
+          "coordinates": ["z"],
+          "system": {
+            "type": "ParametricCRS",
+            "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+          }
+        }
+      ]
+    },
+    "parameters": {
+        "air_temperature": {
+          "type": "Parameter",
+          "description": {
+            "en": "Air temperature at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "Kelvin"
+            },
+            "symbol": {
+              "value": "K",
+              "type": "http://codes.wmo.int/common/unit/K"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+            "label": {
+              "en": "Temperature"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "relative_humidity": {
+          "type": "Parameter",
+          "description": {
+            "en": "Relative Humidity in atmosphere at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "%"
+            },
+            "symbol": {
+              "value": "%",
+              "type": "http://codes.wmo.int/common/unit/percent"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+            "label": {
+              "en": "Relative humidity"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_from_direction": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind from direction at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "degree true"
+            },
+            "symbol": {
+              "value": "deg",
+              "type": "http://codes.wmo.int/common/unit/degree_true"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+            "label": {
+              "en": "Wind direction (from which blowing)"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        },
+        "wind_speed": {
+          "type": "Parameter",
+          "description": {
+            "en": "Wind speed at pressure level"
+          },
+          "unit": {
+            "label": {
+              "en": "m/s"
+            },
+            "symbol": {
+              "value": "m/s",
+              "type": "http://codes.wmo.int/common/unit/m_s-1"
+            }
+          },
+          "observedProperty": {
+            "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+            "label": {
+              "en": "Wind speed"
+            }
+          },
+          "measurementType": {
+            "method": "instantaneous",
+            "period": "PT0M"
+          }
+        }
+    },
+    "ranges": {
+      "air_temperature": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t","z"],
+        "shape": [1,13],
+        "values": [244.75,249.0,
+          253.0,262.125,269.375,
+          279.375,286.875,290.875,
+          293.25,293.125,290.0,289.375,
+          290.5]
+      },
+      "wind_from_direction": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t","z"],
+        "shape": [1,13],
+        "values": [335.9375,338.25,
+          337.125,339.3125,296.6875,
+          292.125,280.8125,271.875,
+          256.375,233.125,205.0,
+          153.75,109.3125]
+      },
+      "wind_speed": {
+        "type": "NdArray",
+        "dataType": "float",
+        "axisNames": ["t","z"],
+        "shape": [1,13],
+        "values": [10.0,10.125,
+          10.0625,10.375,11.375,
+          12.25,9.0,8.75,8.125,
+          9.375,8.375,4.9375,2.0]
+      }
+    }
+  }
+
+```
+
+## Extract data for a profile (an ordered set of data points along a vertical line at a fixed horizontal position and fixed time) for a height range from the 2022061704 instance
+## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/position?coords=POINT(-75.718 45.492)&parameter-name=air_temperature,wind_from_direction,wind_speed&datetime=2022-06-22T10:00Z&crs=EPSG:4326&f=CoverageJSON&z=32500/100000`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|POINT(-75.718 45.492)|
+|parameter-name=air_temperature,wind_from_direction,wind_speed|
+|datetime|2022-06-22T10:00Z|
+|crs|EPSG:4326|
+|f|CoverageJSON|
+|z|32500/100000|
+
+
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+  "type": "Coverage",
+  "domain": {
+    "type": "Domain",
+    "domainType": "VerticalProfile",
+    "axes": {
+      "x": {"values": [-75.7265625]},
+      "y": {"values": [45.515625]},
+      "z": {"values": [
+          32500.0,35000.0,37500.0,
+          40000.0,45000.0,50000.0,
+          55000.0,60000.0,65000.0,
+          70000.0,75000.0,80000.0,
+          85000.0,90000.0,92500.0,
+          95000.0,97500.0,100000.0]
+      },
+      "t": {"values": ["2022-06-22T10:00Z"]}
+    },
+    "referencing": [
+      {
+        "coordinates": ["x","y"],
+        "system": {
+          "type": "GeographicCRS",
+          "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+        }
+      },
+      {
+        "coordinates": ["t"],
+        "system": {
+          "type": "TemporalCRS",
+          "calendar": "Gregorian"
+        }
+      },
+      {
+        "coordinates": ["z"],
+        "system": {
+          "type": "ParametricCRS",
+          "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+        }
+      }
+    ]
+  },
+  "parameters": {
+      "air_temperature": {
+        "type": "Parameter",
+        "description": {
+          "en": "Air temperature at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "Kelvin"
+          },
+          "symbol": {
+            "value": "K",
+            "type": "http://codes.wmo.int/common/unit/K"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+          "label": {
+            "en": "Temperature"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      },
+      "relative_humidity": {
+        "type": "Parameter",
+        "description": {
+          "en": "Relative Humidity in atmosphere at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "%"
+          },
+          "symbol": {
+            "value": "%",
+            "type": "http://codes.wmo.int/common/unit/percent"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+          "label": {
+            "en": "Relative humidity"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      },
+      "wind_from_direction": {
+        "type": "Parameter",
+        "description": {
+          "en": "Wind from direction at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "degree true"
+          },
+          "symbol": {
+            "value": "deg",
+            "type": "http://codes.wmo.int/common/unit/degree_true"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+          "label": {
+            "en": "Wind direction (from which blowing)"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      },
+      "wind_speed": {
+        "type": "Parameter",
+        "description": {
+          "en": "Wind speed at pressure level"
+        },
+        "unit": {
+          "label": {
+            "en": "m/s"
+          },
+          "symbol": {
+            "value": "m/s",
+            "type": "http://codes.wmo.int/common/unit/m_s-1"
+          }
+        },
+        "observedProperty": {
+          "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+          "label": {
+            "en": "Wind speed"
+          }
+        },
+        "measurementType": {
+          "method": "instantaneous",
+          "period": "PT0M"
+        }
+      }
+    },
+    "ranges": {
+    "air_temperature": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": ["t","z"],
+      "shape": [1,18],
+      "values": [244.75,249.0,
+        253.0,256.375,262.125,
+        266.625,269.375,274.25,
+        279.375,282.75,286.875,
+        289.625,290.875,293.25,
+        293.125,290.0,289.375,
+        290.5]
+    },
+    "wind_from_direction": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": ["t","z"],
+      "shape": [1,18],
+      "values": [335.9375,338.25,
+        337.125,336.0625,339.3125,
+        327.75,296.6875,293.875,
+        292.125,284.375,280.8125,
+        258.3125,271.875,256.375,
+        233.125,205.0,153.75,109.3125]
+    },
+    "wind_speed": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": ["t","z"],
+      "shape": [1,18],
+      "values": [10.0,10.125,10.0625,
+        10.1875,10.375,10.0,11.375,
+        11.875,12.25,11.1875,9.0,8.0,
+        8.75,8.125,9.375,8.375,4.9375,2.0]
+    }
+  }
+}
+
+```
+## Extract data for a timeSeriesProfile (a series of profile features at the same horizontal position with monotonically increasing times) from the 2022061704 instance
+## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/trajectory?coords=LINESTRINGZM(2.109 41.374 100000.0 1655884800,5.405 43.291 75000.0 1655892000,7.493 43.753 35000.0 1655895600,8.987 44.432 50000.0 1655906400,11.272 43.753 70000.0 1655830800,12.458 41.834 100000.0 1655834400)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&crs=EPSG:4326&f=CoverageJSON`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|LINESTRINGZM(2.109 41.374 100000.0 1655884800,5.405 43.291 75000.0 1655892000,7.493 43.753 35000.0 1655895600,8.987 44.432 50000.0 1655906400,11.272 43.753 70000.0 1655830800,12.458 41.834 100000.0 1655834400)|
+|parameter-name|air_temperature,relative_humidity,wind_from_direction,wind_speed|
+|crs|EPSG:4326|
+|f|CoverageJSON|
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+```
+
+## Extract data for a trajectoryProfile (a series of profile features located at points ordered along a trajectory) from the 2022061704 instance
+## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/trajectory
+
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/trajectory?coords=LINESTRINGZM(2.109 41.374 100000.0 1655884800,5.405 43.291 75000.0 1655892000,7.493 43.753 35000.0 1655895600,8.987 44.432 50000.0 1655906400,11.272 43.753 70000.0 1655830800,12.458 41.834 100000.0 1655834400)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&crs=EPSG:4326&f=CoverageJSON`
+
+| Query parameter      | Value |
+| ----------- | ----------- |
+|coords|LINESTRINGZM(2.109 41.374 100000.0 1655884800,5.405 43.291 75000.0 1655892000,7.493 43.753 35000.0 1655895600,8.987 44.432 50000.0 1655906400,11.272 43.753 70000.0 1655830800,12.458 41.834 100000.0 1655834400)|
+|parameter-name|air_temperature,relative_humidity,wind_from_direction,wind_speed|
+|crs|EPSG:4326|
+|f|CoverageJSON|
+
+<details><summary>Unroll for JSON Example</summary>
+<p>
+
+```json
+{
+  "type": "Coverage",
+  "domain": {
+    "type": "Domain",
+    "domainType": "Trajectory",
+    "axes": {
+      "composite": {
+        "dataType": "tuple",
+        "coordinates": ["t","x","y","z"],
+        "values": [["2022-06-22T08:00Z",2.0390625,41.390625,100000.0],
+          ["2022-06-22T10:00Z",5.4140625,43.265625,75000.0],
+          ["2022-06-22T11:00Z",7.5234375,43.734375,35000.0],
+          ["2022-06-22T14:00Z",8.9296875,44.390625,50000.0],
+          ["2022-06-21T17:00Z",11.3203125,43.734375,70000.0],
+          ["2022-06-21T18:00Z",12.4453125,41.859375,100000.0]
+        ]
+      }
+    },
+    "referencing": [
+      {
+        "coordinates": ["x","y"],
+        "system": {
+          "type": "GeographicCRS",
+          "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+        }
+      },
+      {
+        "coordinates": ["t"],
+        "system": {
+          "type": "TemporalCRS",
+          "calendar": "Gregorian"
+        }
+      },
+      {
+        "coordinates": ["z"],
+        "system": {
+          "type": "ParametricCRS",
+          "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+        }
+      }
+    ]
+  },
+"parameters": {
+    "air_temperature": {
+      "type": "Parameter",
+      "description": {
+        "en": "Air temperature at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "Kelvin"
+        },
+        "symbol": {
+          "value": "K",
+          "type": "http://codes.wmo.int/common/unit/K"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+        "label": {
+          "en": "Temperature"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      }
+    },
+    "relative_humidity": {
+      "type": "Parameter",
+      "description": {
+        "en": "Relative Humidity in atmosphere at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "%"
+        },
+        "symbol": {
+          "value": "%",
+          "type": "http://codes.wmo.int/common/unit/percent"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+        "label": {
+          "en": "Relative humidity"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      }
+    },
+    "wind_from_direction": {
+      "type": "Parameter",
+      "description": {
+        "en": "Wind from direction at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "degree true"
+        },
+        "symbol": {
+          "value": "deg",
+          "type": "http://codes.wmo.int/common/unit/degree_true"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+        "label": {
+          "en": "Wind direction (from which blowing)"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      }
+    },
+    "wind_speed": {
+      "type": "Parameter",
+      "description": {
+        "en": "Wind speed at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "m/s"
+        },
+        "symbol": {
+          "value": "m/s",
+          "type": "http://codes.wmo.int/common/unit/m_s-1"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+        "label": {
+          "en": "Wind speed"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      }
+    }
+  },
+  "ranges": {
+    "air_temperature": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": ["composite"],
+      "shape": [6],
+      "values": [297.375,
+        282.375,243.625,
+        262.0,282.5,299.625]
+    },
+    "relative_humidity": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": ["composite"],
+      "shape": [6],
+      "values": [0.767578125,
+        0.8173828125,0.7666015625,
+        0.8974609375,0.634765625,
+        0.5283203125]
+    },
+    "wind_from_direction": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": ["composite"],
+      "shape": [6],
+      "values": [230.125,
+        224.9375,224.0625,
+        225.3125,265.375,
+        232.9375]
+    },
+    "wind_speed": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": ["composite"],
+      "shape": [6],
+      "values": [3.9375,18.125,
+        27.375,28.5625,13.9375,
+        3.375]
+    }
+  }
+}
+```
+
+
 
 Mark Burgoyne  http://labs.metoffice.gov.uk/edr 
 
