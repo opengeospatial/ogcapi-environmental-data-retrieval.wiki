@@ -2610,6 +2610,8 @@ The example above also provides examples of how it is possible to offer provide 
   }
 
 ```
+</p>
+</details>
 
 ## Extract data for a single data point at specified time intervals from the 2022061704 instance
 ## /collections/moglobal-pressure-levels/instances/2022061704/position
@@ -2795,7 +2797,10 @@ The example above also provides examples of how it is possible to offer provide 
       }
     }
   }
+
 ```
+</p>
+</details>
 
 ## Extract data for a timeSeries (a series of data points at the same spatial location with monotonically increasing times) from the 2022061704 instance
 ## /collections/moglobal-pressure-levels/instances/2022061704/position
@@ -3028,6 +3033,8 @@ The example above also provides examples of how it is possible to offer provide 
     }
   }
 ```
+</p>
+</details>
 
 ## Extract data for a trajectory ( a series of data points along a path through space with monotonically increasing times) from the 2022061704 instance
 ## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/trajectory
@@ -3219,6 +3226,8 @@ The example above also provides examples of how it is possible to offer provide 
     }
   }
 ```
+</p>
+</details>
 
 ## Extract data for a profile (an ordered set of data points along a vertical line at a fixed horizontal position and fixed time) for specified height intervals from the 2022061704 instance
 ## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
@@ -3420,6 +3429,8 @@ The example above also provides examples of how it is possible to offer provide 
   }
 
 ```
+</p>
+</details>
 
 ## Extract data for a profile (an ordered set of data points along a vertical line at a fixed horizontal position and fixed time) for a height range from the 2022061704 instance
 ## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
@@ -3625,6 +3636,9 @@ The example above also provides examples of how it is possible to offer provide 
 }
 
 ```
+</p>
+</details>
+
 ## Extract data for a timeSeriesProfile (a series of profile features at the same horizontal position with monotonically increasing times) from the 2022061704 instance
 ## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
 
@@ -3845,7 +3859,8 @@ The example above also provides examples of how it is possible to offer provide 
   }
 }
 ```
-
+</p>
+</details>
 
 
 Mark Burgoyne  http://labs.metoffice.gov.uk/edr 
