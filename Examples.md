@@ -3440,7 +3440,7 @@ The example above also provides examples of how it is possible to offer provide 
 | Query parameter      | Value |
 | ----------- | ----------- |
 |coords|POINT(-75.718 45.492)|
-|parameter-name=air_temperature,wind_from_direction,wind_speed|
+|parameter-name|air_temperature,wind_from_direction,wind_speed|
 |datetime|2022-06-22T10:00Z|
 |crs|EPSG:4326|
 |f|CoverageJSON|
