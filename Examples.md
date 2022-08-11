@@ -1169,7 +1169,7 @@ In the example response the publisher does not support data queries at `collecti
 
 http://www.edr.demo/collections/global-pressure-levels?f=json
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -1508,7 +1508,7 @@ http://www.edr.demo/collections/global-pressure-levels?f=json
 
 http://www.edr.demo/collections/global-pressure-levels/instances?f=json
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -2437,7 +2437,7 @@ The example above also provides examples of how it is possible to offer provide 
 |crs|EPSG:4326|
 |f|CoverageJSON&z=100000.0|
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -2626,7 +2626,7 @@ The example above also provides examples of how it is possible to offer provide 
 |crs|EPSG:4326|f=CoverageJSON|
 |z|100000.0|
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -2816,7 +2816,7 @@ The example above also provides examples of how it is possible to offer provide 
 |f|CoverageJSON|
 |z|100000.0|
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -3048,7 +3048,7 @@ The example above also provides examples of how it is possible to offer provide 
 |crs|EPSG:4326|
 |f|CoverageJSON|
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -3244,7 +3244,7 @@ The example above also provides examples of how it is possible to offer provide 
 |z|100000.0,97500.0,95000.0,92500.0,90000.0,85000.0,75000.0,65000.0,55000.0,45000.0,37500.0,35000.0,32500.0|
 
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -3448,7 +3448,7 @@ The example above also provides examples of how it is possible to offer provide 
 
 
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -3653,7 +3653,7 @@ The example above also provides examples of how it is possible to offer provide 
 |crs|EPSG:4326|
 |f|CoverageJSON|
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
@@ -4317,7 +4317,7 @@ The example above also provides examples of how it is possible to offer provide 
 |crs|EPSG:4326|
 |f|CoverageJSON|
 
-<details><summary>Unroll for JSON Example</summary>
+<details><summary>Unroll for query response</summary>
 <p>
 
 ```json
