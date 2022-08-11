@@ -3037,7 +3037,7 @@ The example above also provides examples of how it is possible to offer provide 
 </details>
 
 ## Extract data for a trajectory ( a series of data points along a path through space with monotonically increasing times) from the 2022061704 instance
-## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/trajectory
+## /collections/moglobal-pressure-levels/instances/2022061704/trajectory
 
 `http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/trajectory?coords=LINESTRINGZM(-0.176 51.621 100000.0 1655769600,2.197 48.926 100000.0 1655776800,13.359 52.646 100000.0 1655780400,10.811 60.022 100000.0 1655784000,25.313 60.241 100000.0 1655787600)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&crs=EPSG:4326&f=CoverageJSON`
 
@@ -3230,7 +3230,7 @@ The example above also provides examples of how it is possible to offer provide 
 </details>
 
 ## Extract data for a profile (an ordered set of data points along a vertical line at a fixed horizontal position and fixed time) for specified height intervals from the 2022061704 instance
-## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
+## /collections/moglobal-pressure-levels/instances/2022061704/position
 
 `http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/position?coords=POINT(-75.718 45.492)&parameter-name=air_temperature,wind_from_direction,wind_speed&datetime=2022-06-22T10:00Z&crs=EPSG:4326&f=CoverageJSON&z=100000.0,97500.0,95000.0,92500.0,90000.0,85000.0,75000.0,65000.0,55000.0,45000.0,37500.0,35000.0,32500.0`
 
@@ -3433,7 +3433,7 @@ The example above also provides examples of how it is possible to offer provide 
 </details>
 
 ## Extract data for a profile (an ordered set of data points along a vertical line at a fixed horizontal position and fixed time) for a height range from the 2022061704 instance
-## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
+## /collections/moglobal-pressure-levels/instances/2022061704/position
 
 `http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/position?coords=POINT(-75.718 45.492)&parameter-name=air_temperature,wind_from_direction,wind_speed&datetime=2022-06-22T10:00Z&crs=EPSG:4326&f=CoverageJSON&z=32500/100000`
 
@@ -3640,13 +3640,15 @@ The example above also provides examples of how it is possible to offer provide 
 </details>
 
 ## Extract data for a timeSeriesProfile (a series of profile features at the same horizontal position with monotonically increasing times) from the 2022061704 instance
-## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position
+## /collections/moglobal-pressure-levels/instances/2022061704/position
 
-`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/trajectory?coords=LINESTRINGZM(2.109 41.374 100000.0 1655884800,5.405 43.291 75000.0 1655892000,7.493 43.753 35000.0 1655895600,8.987 44.432 50000.0 1655906400,11.272 43.753 70000.0 1655830800,12.458 41.834 100000.0 1655834400)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&crs=EPSG:4326&f=CoverageJSON`
+`http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/position?coords=POINT(-92.427 35.461)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&datetime=2022-06-04T10:00Z/2022-06-04T17:00Z&crs=EPSG:4326&f=CoverageJSON&z=65000/100000`
 
 | Query parameter      | Value |
 | ----------- | ----------- |
-|coords|LINESTRINGZM(2.109 41.374 100000.0 1655884800,5.405 43.291 75000.0 1655892000,7.493 43.753 35000.0 1655895600,8.987 44.432 50000.0 1655906400,11.272 43.753 70000.0 1655830800,12.458 41.834 100000.0 1655834400)|
+|coords|POINT(-92.427 35.461)|
+|datetime|2022-06-04T10:00Z/2022-06-04T17:00Z| 
+| z | 65000/100000 |
 |parameter-name|air_temperature,relative_humidity,wind_from_direction,wind_speed|
 |crs|EPSG:4326|
 |f|CoverageJSON|
@@ -3655,10 +3657,656 @@ The example above also provides examples of how it is possible to offer provide 
 <p>
 
 ```json
+{
+  "type": "Coverage",
+  "domain": {
+    "type": "Domain",
+    "domainType": "VerticalProfile",
+    "axes": {
+      "x": {
+        "values": [
+          -92.4609375
+        ]
+      },
+      "y": {
+        "values": [
+          35.484375
+        ]
+      },
+      "z": {
+        "values": [
+          65000.0,
+          70000.0,
+          75000.0,
+          80000.0,
+          85000.0,
+          90000.0,
+          92500.0,
+          95000.0,
+          97500.0,
+          100000.0
+        ]
+      },
+      "t": {
+        "values": [
+          "2022-06-04T10:00Z",
+          "2022-06-04T11:00Z",
+          "2022-06-04T12:00Z",
+          "2022-06-04T13:00Z",
+          "2022-06-04T14:00Z",
+          "2022-06-04T15:00Z",
+          "2022-06-04T16:00Z",
+          "2022-06-04T17:00Z"
+        ]
+      }
+    },
+    "referencing": [
+      {
+        "coordinates": [
+          "x",
+          "y"
+        ],
+        "system": {
+          "type": "GeographicCRS",
+          "id": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]]"
+        }
+      },
+      {
+        "coordinates": [
+          "t"
+        ],
+        "system": {
+          "type": "TemporalCRS",
+          "calendar": "Gregorian"
+        }
+      },
+      {
+        "coordinates": [
+          "z"
+        ],
+        "system": {
+          "type": "ParametricCRS",
+          "id": "PARAMETRICCRS[\"WMO standard atmosphere layer 0\",PDATUM[\"Mean Sea Level\",ANCHOR[\"101325 Pa at 15\u00b0C\"]],CS[parametric,1],AXIS[\"pressure (Pa)\",up],PARAMETRICUNIT[\"Pascal\",1.0]]"
+        }
+      }
+    ]
+  },
+  "parameters": {
+    "air_temperature": {
+      "type": "Parameter",
+      "description": {
+        "en": "Air temperature at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "Kelvin"
+        },
+        "symbol": {
+          "value": "K",
+          "type": "http://codes.wmo.int/common/unit/K"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-0-0",
+        "label": {
+          "en": "Temperature"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      },
+      "categoryEncoding": {
+        "#0E0E15": 242,
+        "#0E1226": 245,
+        "#0C133C": 247,
+        "#171B4D": 249,
+        "#20275F": 251,
+        "#253070": 253,
+        "#243C83": 255,
+        "#375092": 257,
+        "#50659F": 259,
+        "#6879AB": 261,
+        "#808EB9": 263,
+        "#97A3C6": 265,
+        "#AFB9D5": 267,
+        "#C5CCE1": 269,
+        "#DEE3EF": 271,
+        "#F7F9FC": 273,
+        "#FEF8DB": 275,
+        "#FEEFBB": 277,
+        "#FDE69B": 279,
+        "#FDDF7D": 281,
+        "#FED766": 283,
+        "#FECC61": 285,
+        "#FEC25C": 287,
+        "#FCBC56": 289,
+        "#FAAC50": 291,
+        "#F9A34B": 293,
+        "#F89846": 295,
+        "#F68F40": 297,
+        "#F5833B": 299,
+        "#F37336": 301,
+        "#F26234": 303,
+        "#EC4F33": 305,
+        "#E53B33": 307,
+        "#DD2434": 309,
+        "#D41F36": 311,
+        "#C52035": 313,
+        "#A41D2D": 315,
+        "#811E24": 317,
+        "#590B1C": 319,
+        "#341117": 321,
+        "#210B10": 323
+      },
+      "preferredPalette": {
+        "colors": [
+          "#0E0E15",
+          "#0E1226",
+          "#0C133C",
+          "#171B4D",
+          "#20275F",
+          "#253070",
+          "#243C83",
+          "#375092",
+          "#50659F",
+          "#6879AB",
+          "#808EB9",
+          "#97A3C6",
+          "#AFB9D5",
+          "#C5CCE1",
+          "#DEE3EF",
+          "#F7F9FC",
+          "#FEF8DB",
+          "#FEEFBB",
+          "#FDE69B",
+          "#FDDF7D",
+          "#FED766",
+          "#FECC61",
+          "#FEC25C",
+          "#FCBC56",
+          "#FAAC50",
+          "#F9A34B",
+          "#F89846",
+          "#F68F40",
+          "#F5833B",
+          "#F37336",
+          "#F26234",
+          "#EC4F33",
+          "#E53B33",
+          "#DD2434",
+          "#D41F36",
+          "#C52035",
+          "#A41D2D",
+          "#811E24",
+          "#590B1C",
+          "#341117",
+          "#210B10"
+        ]
+      }
+    },
+    "relative_humidity": {
+      "type": "Parameter",
+      "description": {
+        "en": "Relative Humidity in atmosphere at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "%"
+        },
+        "symbol": {
+          "value": "%",
+          "type": "http://codes.wmo.int/common/unit/percent"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-1-1",
+        "label": {
+          "en": "Relative humidity"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      }
+    },
+    "wind_from_direction": {
+      "type": "Parameter",
+      "description": {
+        "en": "Wind from direction at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "degree true"
+        },
+        "symbol": {
+          "value": "deg",
+          "type": "http://codes.wmo.int/common/unit/degree_true"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-0",
+        "label": {
+          "en": "Wind direction (from which blowing)"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      }
+    },
+    "wind_speed": {
+      "type": "Parameter",
+      "description": {
+        "en": "Wind speed at pressure level"
+      },
+      "unit": {
+        "label": {
+          "en": "m/s"
+        },
+        "symbol": {
+          "value": "m/s",
+          "type": "http://codes.wmo.int/common/unit/m_s-1"
+        }
+      },
+      "observedProperty": {
+        "id": "http://codes.wmo.int/grib2/codeflag/4.2/0-2-1",
+        "label": {
+          "en": "Wind speed"
+        }
+      },
+      "measurementType": {
+        "method": "instantaneous",
+        "period": "PT0M"
+      }
+    }
+  },
+  "ranges": {
+    "air_temperature": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": [
+        "t",
+        "z"
+      ],
+      "shape": [
+        8,
+        10
+      ],
+      "values": [
+        281.25,
+        285.875,
+        289.75,
+        291.875,
+        295.375,
+        299.75,
+        301.875,
+        304.0,
+        306.0,
+        307.375,
+        280.75,
+        285.875,
+        289.875,
+        293.375,
+        295.875,
+        299.75,
+        301.5,
+        303.0,
+        304.0,
+        305.625,
+        280.75,
+        285.75,
+        290.0,
+        293.875,
+        296.5,
+        300.0,
+        301.5,
+        302.5,
+        302.875,
+        305.0,
+        280.625,
+        285.625,
+        290.0,
+        294.0,
+        297.0,
+        300.0,
+        301.125,
+        302.125,
+        302.5,
+        304.875,
+        280.375,
+        285.625,
+        290.0,
+        294.125,
+        297.375,
+        299.5,
+        300.625,
+        302.125,
+        302.25,
+        304.875,
+        280.25,
+        285.75,
+        290.125,
+        294.0,
+        296.875,
+        298.625,
+        300.25,
+        302.125,
+        301.5,
+        303.75,
+        280.125,
+        285.625,
+        290.0,
+        293.875,
+        296.625,
+        298.375,
+        299.875,
+        300.5,
+        300.75,
+        302.75,
+        280.0,
+        285.5,
+        289.75,
+        293.75,
+        296.75,
+        298.5,
+        299.375,
+        300.25,
+        300.625,
+        302.5
+      ]
+    },
+    "relative_humidity": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": [
+        "t",
+        "z"
+      ],
+      "shape": [
+        8,
+        10
+      ],
+      "values": [
+        0.5927734375,
+        0.443359375,
+        0.5009765625,
+        0.5146484375,
+        0.5029296875,
+        0.4453125,
+        0.4189453125,
+        0.39453125,
+        0.375,
+        0.3779296875,
+        0.619140625,
+        0.4384765625,
+        0.482421875,
+        0.4326171875,
+        0.4560546875,
+        0.4248046875,
+        0.43359375,
+        0.4326171875,
+        0.45703125,
+        0.4658203125,
+        0.6015625,
+        0.44140625,
+        0.4814453125,
+        0.3798828125,
+        0.423828125,
+        0.396484375,
+        0.4228515625,
+        0.4404296875,
+        0.494140625,
+        0.5126953125,
+        0.599609375,
+        0.4501953125,
+        0.48046875,
+        0.322265625,
+        0.38671875,
+        0.39453125,
+        0.43359375,
+        0.4521484375,
+        0.5009765625,
+        0.541015625,
+        0.619140625,
+        0.4541015625,
+        0.474609375,
+        0.3115234375,
+        0.3408203125,
+        0.419921875,
+        0.4560546875,
+        0.443359375,
+        0.5078125,
+        0.548828125,
+        0.62109375,
+        0.4375,
+        0.46875,
+        0.2578125,
+        0.3447265625,
+        0.478515625,
+        0.4716796875,
+        0.4365234375,
+        0.541015625,
+        0.57421875,
+        0.6220703125,
+        0.44140625,
+        0.4775390625,
+        0.2138671875,
+        0.3583984375,
+        0.5029296875,
+        0.482421875,
+        0.55078125,
+        0.5791015625,
+        0.630859375,
+        0.6240234375,
+        0.45703125,
+        0.478515625,
+        0.197265625,
+        0.375,
+        0.494140625,
+        0.5126953125,
+        0.552734375,
+        0.583984375,
+        0.67578125
+      ]
+    },
+    "wind_from_direction": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": [
+        "t",
+        "z"
+      ],
+      "shape": [
+        8,
+        10
+      ],
+      "values": [
+        88.5625,
+        71.4375,
+        70.5,
+        21.875,
+        19.375,
+        81.6875,
+        107.125,
+        123.5,
+        132.4375,
+        132.0,
+        82.1875,
+        80.4375,
+        80.25,
+        59.875,
+        353.5625,
+        42.6875,
+        114.4375,
+        153.625,
+        165.375,
+        169.5,
+        66.375,
+        84.3125,
+        83.3125,
+        85.125,
+        31.75,
+        36.875,
+        132.375,
+        169.8125,
+        181.0625,
+        184.4375,
+        57.875,
+        85.125,
+        87.375,
+        94.875,
+        75.875,
+        68.1875,
+        164.6875,
+        184.6875,
+        187.375,
+        189.4375,
+        59.875,
+        83.375,
+        90.875,
+        102.25,
+        95.8125,
+        180.0,
+        194.0625,
+        198.9375,
+        189.875,
+        193.6875,
+        61.9375,
+        81.25,
+        92.25,
+        107.0,
+        94.375,
+        226.625,
+        215.0,
+        206.3125,
+        202.25,
+        216.875,
+        69.6875,
+        84.8125,
+        100.375,
+        99.4375,
+        46.5,
+        264.125,
+        231.125,
+        213.125,
+        229.3125,
+        253.75,
+        74.625,
+        94.4375,
+        108.4375,
+        81.8125,
+        27.0,
+        283.25,
+        240.0625,
+        228.0625,
+        242.5625,
+        258.875
+      ]
+    },
+    "wind_speed": {
+      "type": "NdArray",
+      "dataType": "float",
+      "axisNames": [
+        "t",
+        "z"
+      ],
+      "shape": [
+        8,
+        10
+      ],
+      "values": [
+        3.8125,
+        8.25,
+        9.375,
+        3.25,
+        2.4375,
+        2.8125,
+        3.5,
+        4.5625,
+        3.9375,
+        2.125,
+        4.375,
+        8.8125,
+        9.625,
+        6.375,
+        3.875,
+        2.1875,
+        2.25,
+        4.625,
+        4.9375,
+        2.25,
+        4.125,
+        8.8125,
+        9.4375,
+        7.6875,
+        3.875,
+        1.375,
+        1.9375,
+        4.75,
+        5.1875,
+        2.0,
+        4.75,
+        8.4375,
+        8.9375,
+        8.0625,
+        4.5,
+        0.6875,
+        2.375,
+        5.3125,
+        4.875,
+        1.6875,
+        5.625,
+        8.125,
+        8.25,
+        7.6875,
+        4.9375,
+        0.6875,
+        3.5,
+        5.5625,
+        4.1875,
+        1.1875,
+        5.875,
+        7.1875,
+        7.1875,
+        6.375,
+        3.3125,
+        2.3125,
+        4.5625,
+        5.625,
+        3.875,
+        1.25,
+        5.125,
+        5.875,
+        5.9375,
+        4.75,
+        2.5,
+        3.0625,
+        4.125,
+        7.0,
+        4.125,
+        1.8125,
+        3.5625,
+        4.4375,
+        4.5625,
+        3.5,
+        3.4375,
+        3.8125,
+        4.75,
+        7.375,
+        4.625,
+        1.8125
+      ]
+    }
+  }
+}
+
 ```
+</p>
+</details>
 
 ## Extract data for a trajectoryProfile (a series of profile features located at points ordered along a trajectory) from the 2022061704 instance
-## http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022061704/trajectory
+## /collections/moglobal-pressure-levels/instances/2022061704/trajectory
 
 `http://www.edr.demo/collections/moglobal-pressure-levels/instances/2022062204/trajectory?coords=LINESTRINGZM(2.109 41.374 100000.0 1655884800,5.405 43.291 75000.0 1655892000,7.493 43.753 35000.0 1655895600,8.987 44.432 50000.0 1655906400,11.272 43.753 70000.0 1655830800,12.458 41.834 100000.0 1655834400)&parameter-name=air_temperature,relative_humidity,wind_from_direction,wind_speed&crs=EPSG:4326&f=CoverageJSON`
 
