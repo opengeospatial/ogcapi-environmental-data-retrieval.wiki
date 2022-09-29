@@ -11,15 +11,16 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2022-09-08 #84](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-09-08)
+- [2022-09-29 #85](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-09-29)
 
 Last
 
-- [2022-08-25 #83](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-08-25)
+- [2022-09-08 #84](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-09-08)
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2022-08-25 #83](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-08-25)
 - [2022-08-11 #82](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-08-11)
 - [2022-07-28 #81](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-07-28)
 - [2022-07-14 #80](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-07-14) Cancelled
