@@ -20,6 +20,7 @@ Last
 <details><summary>Older meetings</summary>
 <p>
 
+- [2022-11-03 #88](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-11-03)
 - [2022-10-20 #87](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-10-20)
 - [2022-10-05 #86](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-10-05) OGC Member Meeting, API Day
 - [2022-09-29 #85](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-09-29)
