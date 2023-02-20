@@ -134,7 +134,11 @@ The [OGC API-EDR Standard](https://www.ogc.org/standards/ogcapi-edr) was publish
 
 A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) was developed and was publically available from Dec 2022 using the open source test suite generator [TeamEngine](https://github.com/opengeospatial/teamengine).
 
-A formal Corrigendum, V1.0.1, has been approved and published in 2022.
+A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but will be issued with V1.1.
+
+The backward compatible V1.1 is nearly ready for approval, having had a Public Comment period at the end of 2022 and early 2023. It will support HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
+
+Work has started on a V1.2 to support the Pub/Sub pattern, and data-stream responses are a possibility for V1.3 in 2024. 
 
 ## FAQ
 [Frequently Asked Questions](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/FAQ) pages are being established and will help define some Best Practices. 
