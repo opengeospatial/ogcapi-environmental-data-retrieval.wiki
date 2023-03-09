@@ -11,21 +11,23 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2023-02-09 #93](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2023-02-09)
+- [2023-03-09 #93](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2023-03-09)
 
 Last
-
-- [2023-01-26 #92](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2023-01-26)
+ 
+- [2023-02-22 #94](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2023-02-22)  OGC Member Meeting, Frascati, API Day
+- [2023-02-09 #93](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2023-02-09)
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2023-01-26 #92](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2023-01-26)
 - [2023-01-12 #91](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2023-01-12)
 - [2022-12-01 #90](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-12-01)
 - [2022-11-17 #89](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-11-17)
 - [2022-11-03 #88](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-11-03) Cancelled
 - [2022-10-20 #87](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-10-20)
-- [2022-10-05 #86](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-10-05) OGC Member Meeting, API Day
+- [2022-10-05 #86](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-10-05) OGC Member Meeting, Singapore, API Day
 - [2022-09-29 #85](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-09-29)
 - [2022-09-08 #84](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-09-08)
 - [2022-08-25 #83](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2022-08-25)
