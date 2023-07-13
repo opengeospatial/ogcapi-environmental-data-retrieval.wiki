@@ -4513,7 +4513,7 @@ The example above also provides examples of how it is possible to offer provide 
 
 Mark Burgoyne  http://labs.metoffice.gov.uk/edr 
 
-Shane Mill     https://data-api.mdl.nws.noaa.gov/EDR-API 
+Shane Mill     http://edr-api.mdl.nws.noaa.gov/OGC-EDR-API 
 
 Igor Andruska  http://ogcie.iblsoft.com:8089/oab/ 
 
