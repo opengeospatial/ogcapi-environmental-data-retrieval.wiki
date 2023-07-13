@@ -146,7 +146,7 @@ A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-og
 
 A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but will be issued with V1.1.
 
-The backward compatible V1.1 is nearly ready for approval, having had a Public Comment period at the end of 2022 and early 2023. It will support HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
+The backward compatible V1.1 was approved 9 June 2023, having had a Public Comment period at the end of 2022 and early 2023. It supports HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
 
 Work has started on a V1.2 to support the Pub/Sub pattern, and data-stream responses are a possibility for V1.3 in 2024. 
 
