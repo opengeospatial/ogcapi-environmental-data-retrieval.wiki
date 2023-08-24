@@ -149,7 +149,7 @@ A formal Corrigendum, V1.0.1, was approved and published in 2022. Further correc
 
 The backward compatible V1.1 was approved 9 June 2023 and published, having had a Public Comment period at the end of 2022 and early 2023. It supports HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
 
-Work has started on a V1.2 to support the Pub/Sub pattern, and data-stream responses are a possibility for V1.3 in 2024. 
+Work has started on V1.2 with minor improvements, a Part 2 to support the Pub/Sub pattern, and probably a Part 3 to support requests for Aggregation of data or Summary Statistics. Data-stream responses are a possibility for future work or the PubSub pattern. 
 
 ## FAQ
 [Frequently Asked Questions](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/FAQ) pages are being established and will help define some Best Practices. 
