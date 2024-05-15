@@ -6,3 +6,4 @@
 ### [Examples](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Examples)  
 ### [Implementations](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/tree/master/implementations)
 ### [OAB-Review](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review)
+### [Compliance-to-OGC-Web-API-Guidelines](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Compliance-to-OGC-Web-API-Guidelines)
