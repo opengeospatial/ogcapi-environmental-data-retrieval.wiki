@@ -158,7 +158,9 @@ In the Planning Committee, there was: a comprehensive discussion; agreement to n
 
 The [OGC API-EDR Standard](https://www.ogc.org/standards/ogcapi-edr) was published on 13 September 2021
 
-A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) was developed and was publically available from Dec 2022 using the open source test suite generator [TeamEngine](https://github.com/opengeospatial/teamengine).
+A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) was developed and was publicly available from Dec 2022 using the open source test suite generator [TeamEngine](https://github.com/opengeospatial/teamengine).
+
+All versions and parts of the Standard conform to the [OGC Web API guidelines](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Compliance-to-OGC-Web-API-Guidelines). See the [completed checklists](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/tree/chris-little-GuidelinesChecklists/ogc-web-api-guidelines).
 
 A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but was issued with V1.1 rather than create a V1.0.1.
 
