@@ -160,7 +160,7 @@ The [OGC API-EDR Standard](https://www.ogc.org/standards/ogcapi-edr) was publish
 
 A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-ogcapi-edr10) was developed and was publically available from Dec 2022 using the open source test suite generator [TeamEngine](https://github.com/opengeospatial/teamengine).
 
-A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but will be issued with V1.1.
+A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but was issued with V1.1 rather than create a V1.0.1.
 
 The backward compatible V1.1 was approved 9 June 2023 and published, having had a Public Comment period at the end of 2022 and early 2023. It supports HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
 
