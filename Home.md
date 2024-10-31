@@ -167,11 +167,15 @@ A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-og
 
 All versions and parts of the Standard conform to the [OGC Web API guidelines](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Compliance-to-OGC-Web-API-Guidelines). See the [completed checklists](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/tree/chris-little-GuidelinesChecklists/ogc-web-api-guidelines).
 
-A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but was issued with V1.1 rather than create a V1.0.1.
+A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but was issued with V1.1 rather than create a V1.0.2.
 
 The backward compatible V1.1 was approved 9 June 2023 and published, having had a Public Comment period at the end of 2022 and early 2023. It supports HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
 
-Work has started on V1.2 with minor improvements, a Part 2 to support the Pub/Sub pattern, and probably a Part 3 to support requests for Aggregation of data or Summary Statistics. Data-stream responses are a possibility for future work or the PubSub pattern. 
+OGC API-EDR Part 2: Publish-Subscribe Workflow to support the Pub/Sub pattern was published 23 September 2024.
+
+Work has started on V1.2 with minor improvements, a Part 3 to support restrictive profiles and probably a Part 4 to support requests for Aggregation of data or Summary Statistics. Data-stream responses are a possibility for future work. 
+
+
 
 ## FAQ
 [Frequently Asked Questions](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/FAQ) pages are being established and will help define some Best Practices. 
