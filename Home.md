@@ -11,15 +11,16 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2025-01-09 #126](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2025-01-09)
+- [2025-01-23 #127](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2025-01-23)
 
 Last
 
-- [2024-12-05 #125](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2024-12-05)
+- [2025-01-09 #126](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2025-01-09)
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2024-12-05 #125](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2024-12-05)
 - [2024-11-06 #124](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2024-11-06) OGC Member Meeting, Goyang, API Day
 - [2024-10-17 #123](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2024-10-17) Postponed to 2024-10-31
 - [2024-10-03 #122](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2024-10-03)
