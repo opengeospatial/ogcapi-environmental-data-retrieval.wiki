@@ -6,13 +6,13 @@
 1. 2023 Discussed requirements requested by RODEO, DGIWG, Aviation and others.
 2. 2024 Agreed not in Part 1: Core V1.2 but separate Part 3: Profile Support
 * Examples:
-* * Restrict/specify queries supported
-* * Restrict/specify CRSs supported
-* * Specify output payload format
-* * Mandate something instead of optional
-* * Specifying naming conventions for Collections or contents
-* * (restrictive profiles only, probably)
-* * Better support for service documentation 
+    * Restrict/specify queries supported
+    * Restrict/specify CRSs supported` 
+    * Specify output payload format`
+    * Mandate something instead of optional`
+    * Specifying naming conventions for Collections or contents`
+    * (restrictive profiles only, probably)`
+    * Better support for service documentation `
 
 3. There are several implementations (private, public and commercial) tracking the Core Part 1 standard. The developers requested Part 2: Publish -Subscribe Workflow, now published and  
 
