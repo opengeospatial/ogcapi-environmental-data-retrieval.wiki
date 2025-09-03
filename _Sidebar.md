@@ -5,5 +5,5 @@
 ### [Portal](https://portal.opengeospatial.org/?m=projects&a=view&project_id=627)  
 ### [Examples](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Examples)  
 ### [Implementations](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/tree/master/implementations)
-### [OAB-Review V1.0.0](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review V1.0.0)
+### [OAB-Review V1.0.0](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/OAB-Review-V1.0.0)
 ### [Compliance-to-OGC-Web-API-Guidelines](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Compliance-to-OGC-Web-API-Guidelines)
