@@ -4,7 +4,9 @@
 ### Points to present
 
 1. 2023 Discussed requirements requested by RODEO, DGIWG, Aviation and others.
-2. 2024 Agreed not in Part 1: Core V1.2 but separate Part 3: Profile Support
+
+2. 2024 Agreed not in Part 1: Core V1.2 but separate Part 3: Profile Support 
+    * When Core V1.2 presented to OAB, most discussion was around proposed Part 3!
 * Examples:
     * Restrict/specify queries supported
     * Restrict/specify CRSs supported` 
@@ -14,9 +16,9 @@
     * (restrictive profiles only, probably)`
     * Better support for service documentation `
 
-3. There are several implementations (private, public and commercial) tracking the Core Part 1 standard. The developers requested Part 2: Publish -Subscribe Workflow, now published and  
+3. There are several implementations (private, public and commercial) tracking the Core Part 1 standard. Various developers requested Part 2: Publish -Subscribe Workflow, now published. They also asked for profiling/conventions for their domain of interest to restrict flexibility and improve interoperability/  
 
-4. Technical content has been very stable for months. Future extra echnical content is not envisaged, but a generic standard for other APIs is a reasonable development, following the trail of Part 2: Pub-Sub. 
+4. Technical content has been very stable for months. Future extra echnical content is not envisaged, but a generic standard for other APIs is a reasonable development, following the path of Part 2: Pub-Sub. 
 
 5. Main issue is tracking and consistency with other APIs, Mod Spec, and producing a simple to use document for web developers and end users.
 
