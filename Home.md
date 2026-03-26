@@ -11,18 +11,19 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2026-03-12 #141](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-03-12) 
+- [2026-03-26 #142](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-03-26) 
 
 Last
 
+- [2026-03-12 #141](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-03-12) 
 - [2026-03-04 #140](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-03-04) OGC Member Meeting, Philadelphia, API Day
-- [2026-02-26 #139](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-02-26) Cancelled
-- [2026-02-12 #138](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-02-12) 
-- [2026-01-29 #137](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-01-29) 
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2026-02-26 #139](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-02-26) Cancelled
+- [2026-02-12 #138](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-02-12) 
+- [2026-01-29 #137](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-01-29) 
 - [2026-01-15 #136](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-01-15) 
 - [2025-12-18 #135](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2025-12-18) 
 - [2025-12-04 #134](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2025-12-04) 
