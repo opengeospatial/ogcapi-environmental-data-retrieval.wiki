@@ -11,10 +11,11 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2026-05-21 #145](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-05-21) 
+- [2026-06-02 #146](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-06-02) OGC TC Meeting Helsinki
 
 Last
 
+- [2026-05-21 #145](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-05-21) Cancelled
 - [2026-05-07 #144](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-05-07) 
 
 
