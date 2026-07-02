@@ -195,11 +195,13 @@ A formal Corrigendum, V1.0.1, was approved and published in 2022. Further correc
 
 The backward compatible V1.1 was approved 9 June 2023 and published, having had a Public Comment period at the end of 2022 and early 2023. It supports HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
 
-OGC API-EDR Part 2: Publish-Subscribe Workflow to support the Pub/Sub pattern was published 23 September 2024.
+OGC API-EDR Part 2: Publish-Subscribe Workflow to support the Pub/Sub pattern was published 23 September 2024. Data-stream responses were a possibility for future work, but should be addessed by the event driven Pub-Sub apporach. 
 
-Work has started on V1.2 with minor improvements, a Part 3 to support restrictive profiles and probably a Part 4 to support requests for Aggregation of data or Summary Statistics. Data-stream responses are a possibility for future work. 
+V1.2 with minor improvements has been approved and is awaiting publication, after API-Common Part 2: Geodata (Collections) has been approved and schemas made available.
 
+A Part 3 to support restrictive profiles is being released for Public Comment in July 2026.
 
+Work has started on API-EDR Part 1: Core, V1.3 to support requests for Aggregation of data or Summary Statistics for the requested queries. There will also be a refactoring of the conformance classes to make them more granular and more suitable for a "Building Blocks" approach with automated link following. 
 
 ## FAQ
 [Frequently Asked Questions](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/FAQ) pages are being established and will help define some Best Practices. 
