@@ -192,15 +192,17 @@ A formal draft [Conformance Test Suite](https://github.com/opengeospatial/ets-og
 
 All versions and parts of the Standard conform to the [OGC Web API guidelines](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/wiki/Compliance-to-OGC-Web-API-Guidelines). See the [completed checklists](https://github.com/opengeospatial/ogcapi-environmental-data-retrieval/tree/chris-little-GuidelinesChecklists/ogc-web-api-guidelines).
 
-A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but was issued with V1.1 rather than create a V1.0.2.
+A formal Corrigendum, V1.0.1, was approved and published in 2022. Further corrections have been identified, but were issued with V1.1 rather than create a V1.0.2.
 
 The backward compatible V1.1 was approved 9 June 2023 and published, having had a Public Comment period at the end of 2022 and early 2023. It supports HTTP POST as well as GET, and also categorical and custom dimensions as well as the usual spatial and temporal dimensions.
 
-OGC API-EDR Part 2: Publish-Subscribe Workflow to support the Pub/Sub pattern was published 23 September 2024. Data-stream responses were a possibility for future work, but should be addessed by the event driven Pub-Sub apporach. 
+OGC API-EDR Part 2: Publish-Subscribe Workflow to support the Pub/Sub pattern was published 23 September 2024. Data-stream responses were a possibility for future work, but should be addressed by the event driven Pub-Sub approach. 
 
-V1.2 with minor improvements has been approved and is awaiting publication, after API-Common Part 2: Geodata (Collections) has been approved and schemas made available.
+V1.2 with minor improvements and corrections has been approved and is awaiting publication, after API-Common Part 2: Geodata (Collections) has been approved and schemas made available.
 
-A Part 3 to support restrictive profiles is being released for Public Comment in July 2026.
+V1.0.2 and V1.1.1 will be issued as Corrigenda to apply some of the fixes from V1.2 to the earlier versions, which have been deployed in production mode and may not be upgraded to the latest version immediately.
+
+A Part 3 to support restrictive profiles is being released for Public Comment in August 2026.
 
 Work has started on API-EDR Part 1: Core, V1.3 to support requests for Aggregation of data or Summary Statistics for the requested queries. There will also be a refactoring of the conformance classes to make them more granular and more suitable for a "Building Blocks" approach with automated link following. 
 
