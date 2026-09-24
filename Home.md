@@ -17,11 +17,10 @@ Last
 
 - [2026-08-13 #149](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-08-13) 
 - [2026-07-30 #148](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-07-30) 
-- [2026-06-18 #147](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-06-18) 
-
 <details><summary>Older meetings</summary>
 <p>
 
+- [2026-06-18 #147](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-06-18) 
 - [2026-06-02 #146](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-06-02) OGC TC Meeting Helsinki
 - [2026-05-21 #145](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-05-21) Cancelled
 - [2026-05-07 #144](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-05-07) 
