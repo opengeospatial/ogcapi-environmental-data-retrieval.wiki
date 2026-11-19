@@ -11,10 +11,11 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2026-11-05 #151](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-11-05) 
+- [2026-11-19 #152](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-11-19) 
 
 Last
 
+- [2026-11-05 #151](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-11-05) 
 - [2026-10-22 #150](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-10-22) 
 - [2026-10-08 #149](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-10-08) This meeting & September's CANCELLED as No Quorum
 
