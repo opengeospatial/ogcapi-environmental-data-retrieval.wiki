@@ -11,18 +11,18 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
 
-- [2026-12-03 #153](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-12-03) 
+- [2026-12-17 #154](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-12-17) 
 
 Last
 
+- [2026-12-03 #153](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-12-03) 
 - [2026-11-19 #152](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-11-19) 
+
+<p>
+<details><summary>Older meetings</summary>
 - [2026-11-05 #151](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-11-05) 
 - [2026-10-22 #150](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-10-22) 
 - [2026-10-08 #149](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-10-08) This meeting & September's CANCELLED as No Quorum
-
-<details><summary>Older meetings</summary>
-<p>
-
 - [2026-07-30 #148](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-07-30) 
 - [2026-06-18 #147](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-06-18) 
 - [2026-06-02 #146](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/2026-06-02) OGC TC Meeting Helsinki
